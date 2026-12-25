@@ -6,19 +6,19 @@
   <title>HK 넥서스 스마트 글래스 — 손안의 기술로 세계를 연결하는 HK 넥서스</title>
   <style>
     :root {
-      --nexus-bg: #070911;
-      --nexus-bg-deep: #05070e;
-      --nexus-card: #0e1424;
-      --nexus-card-soft: #151f36;
-      --nexus-header-bg: rgba(7, 9, 17, 0.94);
-      --nexus-border: rgba(245, 196, 81, 0.28);
-      --nexus-cyan: #f5c451;
-      --nexus-indigo: #c98a12;
-      --nexus-gold: #f5c451;
+      --nexus-bg: #071130;
+      --nexus-bg-deep: #050c24;
+      --nexus-card: #0d1d4d;
+      --nexus-card-soft: #132763;
+      --nexus-header-bg: rgba(6, 15, 42, 0.96);
+      --nexus-border: rgba(125, 179, 255, 0.34);
+      --nexus-cyan: #38bdf8;
+      --nexus-indigo: #6366f1;
+      --nexus-gold: #ffeb00;
       --nexus-gold-strong: #ffbe2e;
-      --nexus-emerald: #22c55e;
-      --nexus-text: #f4f7fc;
-      --nexus-sub: #9eb0ca;
+      --nexus-emerald: #10b981;
+      --nexus-text: #f8fafc;
+      --nexus-sub: #cbd5e1;
     }
     * {
       box-sizing: border-box;
@@ -30,20 +30,20 @@
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #171f38 0%, var(--nexus-bg) 56%, var(--nexus-bg-deep) 100%);
+      background: radial-gradient(circle at top, #132a6e 0%, var(--nexus-bg) 52%, var(--nexus-bg-deep) 100%);
       color: var(--nexus-text);
       line-height: 1.56;
       min-height: 100vh;
     }
 
-    /* ===== 1. 상단 고정 헤더 ===== */
+    /* ===== 1. 상단 고정 헤더 (삼선 아이콘 · 단일 HK 넥서스 · 60개국어) ===== */
     .top-header {
       position: sticky;
       top: 0;
       z-index: 1000;
       background: var(--nexus-header-bg);
       backdrop-filter: blur(12px);
-      border-bottom: 1.5px solid rgba(245, 196, 81, 0.42);
+      border-bottom: 1.5px solid rgba(255, 190, 46, 0.42);
       padding: 12px 16px;
     }
     .header-inner {
@@ -71,7 +71,7 @@
       justify-content: center;
       width: 42px;
       height: 40px;
-      background: #141f38;
+      background: #13224a;
       color: var(--nexus-gold-strong);
       border: 1.5px solid var(--nexus-gold-strong);
       border-radius: 10px;
@@ -81,8 +81,8 @@
     }
     .header-menu-btn:hover,
     .header-menu-btn:focus-visible {
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
+      background: var(--nexus-gold-strong);
+      color: #061029;
       outline: none;
     }
     .hamburger-bars {
@@ -111,8 +111,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #0e1424;
-      border: 1.5px solid rgba(245, 196, 81, 0.58);
+      background: #0f1c3f;
+      border: 1.5px solid rgba(255, 190, 46, 0.65);
       border-radius: 10px;
       padding: 6px 10px;
     }
@@ -123,23 +123,23 @@
       font-size: 0.88rem;
       font-weight: 700;
       cursor: pointer;
-      max-width: 170px;
+      max-width: 156px;
     }
     .lang-select:focus {
       outline: none;
     }
     .lang-select option {
-      background: #0e1424;
-      color: #f4f7fc;
+      background: #0b1633;
+      color: #f8fafc;
     }
 
-    /* ===== 2. 왼쪽 측면 슬라이드 사이드바 & 단독 아코디언 ===== */
+    /* ===== 2. 왼쪽 측면 슬라이드 사이드바 & 양파 껍질식 단독 아코디언 ===== */
     .drawer-backdrop {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 1500;
-      background: rgba(2, 4, 10, 0.8);
+      background: rgba(2, 6, 17, 0.76);
       backdrop-filter: blur(4px);
     }
     .drawer-backdrop.open {
@@ -152,9 +152,9 @@
       bottom: 0;
       z-index: 1600;
       width: min(380px, 92vw);
-      background: #090e1c;
-      border-right: 1.5px solid rgba(245, 196, 81, 0.55);
-      box-shadow: 12px 0 38px rgba(0, 0, 0, 0.85);
+      background: #081333;
+      border-right: 1.5px solid rgba(255, 190, 46, 0.58);
+      box-shadow: 12px 0 38px rgba(0, 0, 0, 0.82);
       padding: 16px 14px 48px;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
@@ -174,7 +174,7 @@
       justify-content: space-between;
       padding-bottom: 12px;
       margin-bottom: 4px;
-      border-bottom: 1px solid rgba(245, 196, 81, 0.25);
+      border-bottom: 1px solid rgba(125, 179, 255, 0.3);
       flex-shrink: 0;
     }
     .sidebar-brand {
@@ -183,8 +183,8 @@
       color: var(--nexus-gold);
     }
     .sidebar-close-btn {
-      background: #141f38;
-      color: #f4f7fc;
+      background: #142759;
+      color: #ffffff;
       border: 1px solid var(--nexus-border);
       border-radius: 8px;
       padding: 6px 12px;
@@ -195,7 +195,7 @@
     .sidebar-group-label {
       font-size: 0.78rem;
       font-weight: 800;
-      color: var(--nexus-gold);
+      color: var(--nexus-cyan);
       margin-top: 10px;
       margin-bottom: 2px;
       padding-left: 4px;
@@ -209,9 +209,9 @@
       gap: 8px;
       width: 100%;
       padding: 12px 13px;
-      background: #10182d;
-      color: #f4f7fc;
-      border: 1px solid rgba(245, 196, 81, 0.22);
+      background: #112252;
+      color: #ffffff;
+      border: 1px solid rgba(125, 179, 255, 0.32);
       border-radius: 10px;
       text-decoration: none;
       font-size: 0.9rem;
@@ -223,9 +223,9 @@
     }
     .drawer-link:hover,
     .drawer-link.active-acc {
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
-      border-color: var(--nexus-gold);
+      background: var(--nexus-gold-strong);
+      color: #061029;
+      border-color: var(--nexus-gold-strong);
     }
     .acc-arrow {
       font-size: 0.82rem;
@@ -238,12 +238,12 @@
     .sidebar-doc-panel {
       display: none;
       width: 100%;
-      background: #060912;
-      border: 1.5px solid rgba(245, 196, 81, 0.45);
+      background: #050d26;
+      border: 1.5px solid rgba(56, 189, 248, 0.52);
       border-radius: 11px;
       padding: 14px;
       font-size: 0.85rem;
-      color: #e6edf8;
+      color: #f1f5f9;
       max-height: 54vh;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
@@ -263,14 +263,14 @@
     }
     .sidebar-doc-list li {
       padding-bottom: 7px;
-      border-bottom: 1px dashed rgba(245, 196, 81, 0.2);
+      border-bottom: 1px dashed rgba(125, 179, 255, 0.2);
     }
     .sidebar-doc-list li:last-child {
       border-bottom: none;
       padding-bottom: 0;
     }
 
-    /* ===== 3. 본문 컨테이너 ===== */
+    /* ===== 3. 본문 컨테이너 (왼쪽 정렬) ===== */
     .nexus-main {
       max-width: 1040px;
       margin: 0 auto;
@@ -281,17 +281,17 @@
       text-align: left;
     }
     .hero-banner {
-      background: linear-gradient(155deg, rgba(21, 31, 54, 0.96), rgba(10, 15, 29, 0.98));
-      border: 1.5px solid rgba(245, 196, 81, 0.35);
+      background: linear-gradient(155deg, rgba(19, 42, 108, 0.94), rgba(10, 22, 58, 0.97));
+      border: 1.5px solid rgba(125, 179, 255, 0.36);
       border-radius: 18px;
       padding: 22px 18px;
       text-align: left;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
     }
     .hero-headline {
       font-size: clamp(1.34rem, 3.6vw, 2.02rem);
       font-weight: 900;
-      color: #f4f7fc;
+      color: #ffffff;
       letter-spacing: -0.02em;
       line-height: 1.35;
       margin-bottom: 12px;
@@ -304,24 +304,24 @@
       gap: 6px;
       padding: 7px 14px;
       border-radius: 999px;
-      background: rgba(6, 9, 18, 0.9);
-      border: 1.5px solid var(--nexus-gold);
+      background: rgba(6, 13, 34, 0.88);
+      border: 1.5px solid var(--nexus-gold-strong);
       color: var(--nexus-gold);
       font-size: 0.83rem;
       font-weight: 800;
     }
     .nexus-section {
-      background: rgba(14, 20, 36, 0.94);
+      background: rgba(13, 29, 77, 0.9);
       border: 1px solid var(--nexus-border);
       border-radius: 18px;
       padding: 18px 16px;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
       text-align: left;
     }
     .section-title {
       font-size: 1.1rem;
       font-weight: 800;
-      color: #f4f7fc;
+      color: #ffffff;
       margin-bottom: 12px;
       display: flex;
       align-items: center;
@@ -341,7 +341,7 @@
       padding: 10px 6px;
       border-radius: 11px;
       border: 1px solid var(--nexus-border);
-      background: #141f38;
+      background: rgba(8, 19, 52, 0.9);
       color: #e2e8f0;
       font-size: 0.88rem;
       font-weight: 800;
@@ -350,22 +350,22 @@
     }
     .lineup-tab.active,
     .lineup-tab:hover {
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
+      background: var(--nexus-gold);
+      color: #071130;
       border-color: var(--nexus-gold);
     }
     .lineup-desc-box {
-      background: #080c17;
+      background: rgba(7, 17, 48, 0.88);
       border: 1px solid var(--nexus-border);
       border-radius: 12px;
       padding: 12px 14px;
       font-size: 0.89rem;
-      color: #f4f7fc;
+      color: #e0f2fe;
       font-weight: 600;
       text-align: left;
     }
 
-    /* ===== 4. HK 넥서스 8대 핵심 허브 (2×4) ===== */
+    /* ===== 4. HK 넥서스 8대 핵심 허브 (2행 × 4열 고정 · 큰 흰 글씨만 표기) ===== */
     .eco-grid-2x4 {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -374,8 +374,8 @@
       width: 100%;
     }
     .eco-card {
-      background: #141f38;
-      border: 1px solid rgba(245, 196, 81, 0.22);
+      background: rgba(9, 21, 58, 0.95);
+      border: 1px solid var(--nexus-border);
       border-radius: 14px;
       padding: 18px 8px;
       display: flex;
@@ -387,19 +387,18 @@
       transition: border-color 0.16s ease, transform 0.16s ease;
     }
     .eco-card:hover {
-      border-color: var(--nexus-gold);
+      border-color: var(--nexus-gold-strong);
       transform: translateY(-2px);
     }
     .eco-icon {
       font-size: 1.55rem;
       margin-bottom: 7px;
       line-height: 1.1;
-      color: var(--nexus-gold);
     }
     .eco-title {
       font-size: 1rem;
       font-weight: 900;
-      color: #f4f7fc;
+      color: #ffffff;
       line-height: 1.28;
       word-break: keep-all;
       overflow-wrap: anywhere;
@@ -424,11 +423,11 @@
       }
     }
 
-    /* ===== 5. 파이결제 10% 할인 계산기 ===== */
+    /* ===== 5. 파이결제 10% 할인 계산기 (외부 앱 이동 없이 100% 페이지 내 즉시 처리) ===== */
     .calc-input {
       width: 100%;
-      background: #080c17;
-      color: #f4f7fc;
+      background: #081336;
+      color: #ffffff;
       border: 1.5px solid var(--nexus-border);
       border-radius: 12px;
       padding: 12px 14px;
@@ -438,7 +437,7 @@
     }
     .calc-summary {
       font-size: 0.92rem;
-      color: var(--nexus-gold);
+      color: #7dd3fc;
       font-weight: 800;
       margin-bottom: 12px;
       text-align: left;
@@ -448,15 +447,15 @@
       padding: 13px 16px;
       border: none;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
+      background: var(--nexus-gold);
+      color: #071130;
       font-size: 0.95rem;
       font-weight: 900;
       cursor: pointer;
       transition: transform 0.14s ease, filter 0.14s ease;
     }
     .calc-cta-bar:hover {
-      filter: brightness(1.06);
+      filter: brightness(1.04);
       transform: translateY(-1px);
     }
     .calc-applied-box {
@@ -464,9 +463,9 @@
       margin-top: 12px;
       padding: 12px 14px;
       border-radius: 12px;
-      background: rgba(34, 197, 94, 0.14);
+      background: rgba(16, 185, 129, 0.16);
       border: 1.5px solid var(--nexus-emerald);
-      color: #dcfce7;
+      color: #ecfdf5;
       font-size: 0.88rem;
       font-weight: 700;
       line-height: 1.55;
@@ -476,10 +475,10 @@
       display: block;
     }
 
-    /* ===== 6. ASI 삐니 + 공식 유튜브/틱톡 ===== */
+    /* ===== 6. ASI 삐니 단독 풀폭 카드 + 공식 유튜브/틱톡 ===== */
     .bbini-full-card {
-      background: #141f38;
-      border: 1px solid rgba(245, 196, 81, 0.32);
+      background: rgba(17, 34, 78, 0.92);
+      border: 1px solid rgba(99, 102, 241, 0.48);
       border-radius: 14px;
       padding: 16px;
       display: flex;
@@ -489,12 +488,12 @@
       text-align: left;
     }
     .bbini-chat-box {
-      background: #060911;
-      border: 1px solid rgba(245, 196, 81, 0.26);
+      background: rgba(6, 13, 34, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.38);
       border-radius: 12px;
       padding: 13px 14px;
       font-size: 0.89rem;
-      color: #e6edf8;
+      color: #e2e8f0;
       min-height: 78px;
       line-height: 1.56;
       text-align: left;
@@ -506,21 +505,21 @@
     }
     .bbini-input {
       flex: 1;
-      background: #080c17;
-      color: #f4f7fc;
+      background: #081336;
+      color: #f8fafc;
       border: 1px solid var(--nexus-border);
       border-radius: 10px;
       padding: 10px 12px;
       font-size: 0.88rem;
     }
     .bbini-send-btn {
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
+      background: linear-gradient(135deg, var(--nexus-cyan), var(--nexus-indigo));
+      color: #041024;
       border: none;
       border-radius: 10px;
       padding: 10px 16px;
       font-size: 0.88rem;
-      font-weight: 900;
+      font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
     }
@@ -530,7 +529,7 @@
       gap: 10px;
       margin-top: 14px;
       padding-top: 14px;
-      border-top: 1px solid rgba(245, 196, 81, 0.2);
+      border-top: 1px solid rgba(125, 179, 255, 0.24);
     }
     .social-shortcut-link {
       display: flex;
@@ -538,19 +537,19 @@
       justify-content: space-between;
       padding: 12px 14px;
       border-radius: 12px;
-      background: #141f38;
-      border: 1px solid rgba(245, 196, 81, 0.26);
-      color: #f4f7fc;
+      background: #11224a;
+      border: 1px solid var(--nexus-border);
+      color: #f8fafc;
       text-decoration: none;
       font-size: 0.86rem;
       font-weight: 700;
       text-align: left;
     }
     .social-shortcut-link:hover {
-      border-color: var(--nexus-gold);
+      border-color: var(--nexus-cyan);
     }
 
-    /* ===== 7. 은행 이동 직통 바 ===== */
+    /* ===== 7. 은행 이동 직통 바 (HKWB · HK 인터넷 은행) ===== */
     .bank-nav-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -572,13 +571,12 @@
       transform: translateY(-2px);
     }
     .btn-hkwb {
-      background: linear-gradient(135deg, var(--nexus-gold), var(--nexus-indigo));
-      color: #070911;
+      background: linear-gradient(135deg, #22d3ee, #06b6d4);
+      color: #041024;
     }
     .btn-hkbank {
-      background: #141f38;
-      color: var(--nexus-gold);
-      border: 1.5px solid var(--nexus-gold);
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
     }
 
     .nexus-footer {
@@ -588,14 +586,14 @@
       padding: 18px 14px 32px;
       color: var(--nexus-sub);
       font-size: 0.8rem;
-      border-top: 1px solid rgba(245, 196, 81, 0.22);
+      border-top: 1px solid rgba(125, 179, 255, 0.2);
     }
     @media (max-width: 600px) {
       .brand-title {
         font-size: 1.22rem;
       }
       .lang-select {
-        max-width: 112px;
+        max-width: 106px;
         font-size: 0.8rem;
       }
       .social-shortcuts-bar,
@@ -606,7 +604,7 @@
   </style>
 </head>
 <body id="top">
-  <!-- 1. 상단 고정 헤더 -->
+  <!-- 1. 상단 고정 헤더 (삼선 · HK 넥서스 · 60개국어) -->
   <header class="top-header" id="hkNexusHeader">
     <div class="header-inner">
       <div class="header-left">
@@ -624,7 +622,7 @@
     </div>
   </header>
 
-  <!-- 2. 왼쪽 측면 슬라이드 사이드바 -->
+  <!-- 2. 왼쪽 빈 화면에서 슬라이드되는 측면 사이드바 (양파 껍질식 단독 아코디언) -->
   <div id="drawerBackdrop" class="drawer-backdrop" onclick="closeNexusDrawer()"></div>
   <aside id="nexusLeftSidebar" class="left-sidebar-drawer" aria-label="HK 넥서스 좌측 메뉴">
     <div class="sidebar-head">
@@ -668,21 +666,28 @@
     <button type="button" class="drawer-link acc-trigger" data-panel="panelAml" onclick="toggleDocPanel(this, 'panelAml')">
       <span data-i18n="menu_aml">🛡️ AML / KYC 보안</span><span class="acc-arrow">▼</span>
     </button>
-    <div id="panelAml" class="sidebar-doc-panel" data-i18n="doc_aml_body"></div>
+    <div id="panelAml" class="sidebar-doc-panel" data-i18n="doc_aml_body">
+      AML / KYC 자금세탁방지 및 신원확인 보안: 국제자금세탁방지기구(FATF) 권고 기준에 따른 고객확인(KYC), 6단계 안면·신분증 검증, 이상거래탐지시스템(FDS) 및 다중 암호화 패턴 잠금을 적용하여 안전한 디지털 자산 결제를 보호합니다.
+    </div>
 
     <button type="button" class="drawer-link acc-trigger" data-panel="panelMica" onclick="toggleDocPanel(this, 'panelMica')">
       <span data-i18n="menu_mica">🇪🇺 MiCA (미카) 보안</span><span class="acc-arrow">▼</span>
     </button>
-    <div id="panelMica" class="sidebar-doc-panel" data-i18n="doc_mica_body"></div>
+    <div id="panelMica" class="sidebar-doc-panel" data-i18n="doc_mica_body">
+      유럽연합(EU) MiCA 가상자산시장법 준수 보안: 준비금 100% 투명 검증, 준비자산 분리 보관, 이용자 상환권 보호 및 공시 의무를 준수하여 글로벌 표준에 부합하는 준비자산 안정성과 자산 보호 체계를 구축합니다.
+    </div>
 
     <button type="button" class="drawer-link acc-trigger" data-panel="panelClarity" onclick="toggleDocPanel(this, 'panelClarity')">
       <span data-i18n="menu_clarity">🇺🇸 CLARITY (클라리티) 보안</span><span class="acc-arrow">▼</span>
     </button>
-    <div id="panelClarity" class="sidebar-doc-panel" data-i18n="doc_clarity_body"></div>
+    <div id="panelClarity" class="sidebar-doc-panel" data-i18n="doc_clarity_body">
+      미국 CLARITY Act 디지털 자산 명확성 법안 준수: 디지털 상품과 결제 자산의 명확한 법적 분류, 탈중앙 네트워크 거버넌스 투명성 및 소비자 자산 분리 수탁 원칙을 준수하여 북미 및 글로벌 규제 환경에 대응합니다.
+    </div>
   </aside>
 
-  <!-- 3. 본문 영역 -->
+  <!-- 3. 본문 영역 (왼쪽 정렬) -->
   <main class="nexus-main">
+    <!-- 메인 히어로 -->
     <section class="hero-banner" aria-label="HK 넥서스 스마트 글래스 메인 안내">
       <h1 class="hero-headline" data-i18n="hero_headline">
         손안의 기술로 세계를 연결하는 HK 넥서스 스마트 글래스
@@ -694,6 +699,7 @@
       </div>
     </section>
 
+    <!-- 스마트 글래스 4종 라인업 -->
     <section id="lineup-section" class="nexus-section">
       <h2 class="section-title" data-i18n="lineup_title">스마트 글래스 4종 라인업</h2>
       <div class="lineup-tabs" role="tablist">
@@ -702,23 +708,51 @@
         <button type="button" class="lineup-tab" data-lineup="raon" onclick="selectLineup(this, 'raon')" data-i18n="tab_raon">라온</button>
         <button type="button" class="lineup-tab" data-lineup="nurion" onclick="selectLineup(this, 'nurion')" data-i18n="tab_nurion">누리온</button>
       </div>
-      <div class="lineup-desc-box" id="lineupDescBox"></div>
-    </section>
-
-    <section id="ecosystem-section" class="nexus-section">
-      <h2 class="section-title" data-i18n="eco_section_title">HK 넥서스 8대 핵심 허브 (2×4)</h2>
-      <div class="eco-grid-2x4">
-        <div class="eco-card"><div class="eco-icon">🪶</div><div class="eco-title" data-i18n="eco_1_t">초경량 프레임</div></div>
-        <div class="eco-card"><div class="eco-icon">🔋</div><div class="eco-title" data-i18n="eco_2_t">36시간 배터리</div></div>
-        <div class="eco-card"><div class="eco-icon">👓</div><div class="eco-title" data-i18n="eco_3_t">다초점·변색</div></div>
-        <div class="eco-card"><div class="eco-icon">🩺</div><div class="eco-title" data-i18n="eco_4_t">혈액 건강검진</div></div>
-        <div class="eco-card"><div class="eco-icon">💾</div><div class="eco-title" data-i18n="eco_5_t">1TB 대용량</div></div>
-        <div class="eco-card"><div class="eco-icon">π</div><div class="eco-title" data-i18n="eco_8_t">파이 결제 10%</div></div>
-        <div class="eco-card"><div class="eco-icon">🏦</div><div class="eco-title" data-i18n="eco_9_t">HKWB · 인터넷은행</div></div>
-        <div class="eco-card"><div class="eco-icon">🛠️</div><div class="eco-title" data-i18n="eco_10_t">SK·KT·LG A/S</div></div>
+      <div class="lineup-desc-box" id="lineupDescBox">
+        기본 스마트 글래스 · 초경량 프레임 · 사진·동영상 촬영 및 음성 연동 지원
       </div>
     </section>
 
+    <!-- HK 넥서스 8대 핵심 허브 (2행 × 4열 = 8개 · 큰 흰 글씨만 표기) -->
+    <section id="ecosystem-section" class="nexus-section">
+      <h2 class="section-title" data-i18n="eco_section_title">HK 넥서스 8대 핵심 허브 (2×4)</h2>
+      <div class="eco-grid-2x4">
+        <div class="eco-card">
+          <div class="eco-icon">🪶</div>
+          <div class="eco-title" data-i18n="eco_1_t">초경량 프레임</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">🔋</div>
+          <div class="eco-title" data-i18n="eco_2_t">36시간 배터리</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">👓</div>
+          <div class="eco-title" data-i18n="eco_3_t">다초점·변색</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">🩺</div>
+          <div class="eco-title" data-i18n="eco_4_t">혈액 건강검진</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">💾</div>
+          <div class="eco-title" data-i18n="eco_5_t">1TB 대용량</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">π</div>
+          <div class="eco-title" data-i18n="eco_8_t">파이 결제 10%</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">🏦</div>
+          <div class="eco-title" data-i18n="eco_9_t">HKWB · 인터넷은행</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-icon">🛠️</div>
+          <div class="eco-title" data-i18n="eco_10_t">SK·KT·LG A/S</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 파이결제 10% 할인 계산기 (외부 앱 이동 없이 페이지 안에서 즉시 적용) -->
     <section id="pi-calc-section" class="nexus-section">
       <h2 class="section-title" data-i18n="calc_title">파이결제 10% 할인 계산기</h2>
       <input
@@ -730,13 +764,16 @@
         oninput="updatePiDiscount()"
         aria-label="원금 입력"
       />
-      <div class="calc-summary" id="piCalcSummary"></div>
+      <div class="calc-summary" id="piCalcSummary">
+        원금: ₩ 1,000,000 · 10% 할인액: -₩ 100,000 · 최종 결제 금액: ₩ 900,000
+      </div>
       <button type="button" class="calc-cta-bar" onclick="applyPiDiscountInPage()" data-i18n="calc_cta">
         파이(Pi) 10% 할인 바로 적용하기
       </button>
       <div class="calc-applied-box" id="piAppliedBox" role="status" aria-live="polite"></div>
     </section>
 
+    <!-- ASI 삐니 고객 안내 비서 (단독 풀폭 확장) -->
     <section id="asi-bbini-section" class="nexus-section" aria-label="ASI 삐니 고객 안내">
       <h2 class="section-title" data-i18n="asi_bbini_title">🤖 ASI 삐니 (고객 안내 비서)</h2>
       <div class="bbini-full-card">
@@ -746,6 +783,7 @@
             type="text"
             id="asiBbiniInput"
             class="bbini-input"
+            placeholder="예: 스마트 글래스 A/S 방법이나 예치 이율을 알려줘"
             onkeydown="if(event.key==='Enter') askAsiBbini();"
           />
           <button type="button" class="bbini-send-btn" onclick="askAsiBbini()" data-i18n="btn_ask">질문</button>
@@ -755,14 +793,14 @@
       <div class="social-shortcuts-bar" aria-label="공식 유튜브 및 틱톡 바로가기">
         <a href="https://www.youtube.com/@Hyekong2026" target="_blank" rel="noopener noreferrer" class="social-shortcut-link">
           <div>
-            <div style="font-size: 0.72rem; color: var(--nexus-gold);">OFFICIAL YOUTUBE</div>
+            <div style="font-size: 0.72rem; color: #38bdf8;">OFFICIAL YOUTUBE</div>
             <div data-i18n="yt_label">▶️ 공식 유튜브 (@Hyekong2026)</div>
           </div>
           <span>↗</span>
         </a>
         <a href="https://www.tiktok.com/@hyekong2025" target="_blank" rel="noopener noreferrer" class="social-shortcut-link">
           <div>
-            <div style="font-size: 0.72rem; color: var(--nexus-gold);">OFFICIAL TIKTOK</div>
+            <div style="font-size: 0.72rem; color: #38bdf8;">OFFICIAL TIKTOK</div>
             <div data-i18n="tt_label">🎵 공식 틱톡 (@hyekong2025)</div>
           </div>
           <span>↗</span>
@@ -770,6 +808,7 @@
       </div>
     </section>
 
+    <!-- 은행 이동 직통 영역 (HKWB · HK 인터넷 은행) -->
     <section id="bank-transfer-section" class="nexus-section" aria-label="은행 이동 바로가기">
       <h2 class="section-title" data-i18n="bank_section_title">🏦 은행 이동 (HKWB · HK 인터넷 은행)</h2>
       <div class="bank-nav-grid">
@@ -786,11 +825,12 @@
   </main>
 
   <footer class="nexus-footer">
-    <div data-i18n="footer_line1"></div>
+    <div data-i18n="footer_line1">HK 넥서스 스마트 글래스 · HKWB · HK 인터넷 은행 | 총재: 이재완 (혜공) · 추천인 코드: ljw2358 · 고객지원: support@hkwb.world</div>
     <div style="margin-top: 4px;">© 2026 HK Group. All Rights Reserved.</div>
   </footer>
 
   <script>
+    // 1. 다국어 60개국어 전체 목록 (1번 ~ 60번)
     const NEXUS_60_LANGUAGES = [
       { code: "ko", label: "1. 한국어 (Korean)", dir: "ltr" },
       { code: "en", label: "2. English (영어)", dir: "ltr" },
@@ -854,26 +894,36 @@
       { code: "hy", label: "60. Հայերեն (Armenian)", dir: "ltr" }
     ];
 
+    // 2. 60개국어 전체 완전 번역 사전
     const BASE_TRANSLATIONS = {
       ko: {
         brand_nexus: "HK 넥서스",
         hero_headline: "손안의 기술로 세계를 연결하는 HK 넥서스 스마트 글래스",
         ref_label: "추천인: ljw2358",
         lineup_title: "스마트 글래스 4종 라인업",
-        tab_basic: "기본", tab_haeon: "해온", tab_raon: "라온", tab_nurion: "누리온",
+        tab_basic: "기본",
+        tab_haeon: "해온",
+        tab_raon: "라온",
+        tab_nurion: "누리온",
         desc_basic: "기본 스마트 글래스 · 초경량 프레임 · 사진·동영상 촬영 및 음성 연동 지원",
         desc_haeon: "해온(Haeon) 스마트 글래스 · 고휘도 야외 AR 디스플레이 · 실시간 자막 및 길안내 특화",
         desc_raon: "라온(Raon) 스마트 글래스 · 듀얼 마이크 노이즈 캔슬링 · 원격 업무 및 다국어 회의 지원",
         desc_nurion: "누리온(Nurion) 스마트 글래스 · 플래그십 생체·패턴 보안 인증 · HKWB·HK 인터넷 은행 다이렉트 결제",
         eco_section_title: "HK 넥서스 8대 핵심 허브 (2×4)",
-        eco_1_t: "초경량 프레임", eco_2_t: "36시간 배터리", eco_3_t: "다초점·변색", eco_4_t: "혈액 건강검진",
-        eco_5_t: "1TB 대용량", eco_8_t: "파이 결제 10%", eco_9_t: "HKWB · 인터넷은행", eco_10_t: "SK·KT·LG A/S",
+        eco_1_t: "초경량 프레임",
+        eco_2_t: "36시간 배터리",
+        eco_3_t: "다초점·변색",
+        eco_4_t: "혈액 건강검진",
+        eco_5_t: "1TB 대용량",
+        eco_8_t: "파이 결제 10%",
+        eco_9_t: "HKWB · 인터넷은행",
+        eco_10_t: "SK·KT·LG A/S",
         calc_title: "파이결제 10% 할인 계산기",
         calc_cta: "파이(Pi) 10% 할인 바로 적용하기",
         calc_fmt: ["원금", "10% 할인액", "최종 결제 금액"],
         calc_applied_msg: "✅ 파이(Pi) 결제 10% 할인이 이 화면에서 즉시 적용되었습니다!",
         asi_bbini_title: "🤖 ASI 삐니 (고객 안내 비서)",
-        bbini_welcome: "안녕하세요! HK 넥서스 스마트 글래스 전담 <strong>ASI 삐니</strong>입니다. 4종 라인업(기본·해온·라온·누리온), SK·KT·LG A/S, Pi 10% 할인 결제, 백서·FAQ 및 HKWB·HK 인터넷 은행 연동을 무엇이든 물어보세요.",
+        bbini_welcome: "안녕하세요! HK 넥서스 스마트 글래스 전담 <strong>ASI 삐니</strong>입니다. 스마트 글래스 4종 라인업(기본·해온·라온·누리온), SK·KT·LG A/S, Pi 10% 할인 결제, 백서·FAQ 및 HKWB·HK 인터넷 은행 연동을 무엇이든 물어보세요.",
         bbini_ph: "예: 스마트 글래스 A/S 방법이나 예치 이율을 알려줘",
         btn_ask: "질문",
         yt_label: "▶️ 공식 유튜브 (@Hyekong2026)",
@@ -893,32 +943,39 @@
         menu_aml: "🛡️ AML / KYC 보안",
         menu_mica: "🇪🇺 MiCA (미카) 보안",
         menu_clarity: "🇺🇸 CLARITY (클라리티) 보안",
-        doc_aml_body: "AML / KYC 자금세탁방지 및 신원확인 보안: FATF 권고 기준 KYC, 6단계 안면·신분증 검증, FDS 및 다중 암호화 패턴 잠금을 적용합니다.",
-        doc_mica_body: "EU MiCA 가상자산시장법 준수 보안: 준비금 100% 투명 검증, 준비자산 분리 보관, 이용자 상환권 보호 및 공시 의무를 준수합니다.",
-        doc_clarity_body: "미국 CLARITY Act 디지털 자산 명확성 법안 준수: 디지털 상품·결제 자산 분류, 거버넌스 투명성 및 분리 수탁 원칙을 준수합니다.",
-        footer_line1: "HK 넥서스 스마트 글래스 · HKWB · HK 인터넷 은행 | 총재: 이재완 (혜공) · 추천인 코드: ljw2358 · 고객지원: support@hkwb.world",
-        wp_prefix: "백서",
-        faq_prefix: "FAQ"
+        doc_aml_body: "AML / KYC 자금세탁방지 및 신원확인 보안: 국제자금세탁방지기구(FATF) 권고 기준에 따른 고객확인(KYC), 6단계 안면·신분증 검증, 이상거래탐지시스템(FDS) 및 다중 암호화 패턴 잠금을 적용하여 안전한 디지털 자산 결제를 보호합니다.",
+        doc_mica_body: "유럽연합(EU) MiCA 가상자산시장법 준수 보안: 준비금 100% 투명 검증, 준비자산 분리 보관, 이용자 상환권 보호 및 공시 의무를 준수하여 글로벌 표준에 부합하는 준비자산 안정성과 자산 보호 체계를 구축합니다.",
+        doc_clarity_body: "미국 CLARITY Act 디지털 자산 명확성 법안 준수: 디지털 상품과 결제 자산의 명확한 법적 분류, 탈중앙 네트워크 거버넌스 투명성 및 소비자 자산 분리 수탁 원칙을 준수하여 북미 및 글로벌 규제 환경에 대응합니다.",
+        footer_line1: "HK 넥서스 스마트 글래스 · HKWB · HK 인터넷 은행 | 총재: 이재완 (혜공) · 추천인 코드: ljw2358 · 고객지원: support@hkwb.world"
       },
       en: {
         brand_nexus: "HK Nexus",
         hero_headline: "HK Nexus Smart Glasses, Connecting the World with Technology in Your Hand",
         ref_label: "Referral: ljw2358",
         lineup_title: "Smart Glasses 4-Model Lineup",
-        tab_basic: "Basic", tab_haeon: "Haeon", tab_raon: "Raon", tab_nurion: "Nurion",
+        tab_basic: "Basic",
+        tab_haeon: "Haeon",
+        tab_raon: "Raon",
+        tab_nurion: "Nurion",
         desc_basic: "Basic Smart Glasses · Ultra-light Frame · Photo/Video Capture & Voice Sync",
         desc_haeon: "Haeon Smart Glasses · High-Brightness Outdoor AR Display · Live Subtitles & Navigation",
         desc_raon: "Raon Smart Glasses · Dual-Mic Noise Canceling · Remote Work & Multilingual Meetings",
         desc_nurion: "Nurion Smart Glasses · Flagship Biometric & Pattern Security · Direct HKWB & HK Internet Bank Payment",
         eco_section_title: "HK Nexus 8 Core Hubs (2×4)",
-        eco_1_t: "Ultra-Light Frame", eco_2_t: "36h Battery", eco_3_t: "Multifocal·Tint", eco_4_t: "Blood Checkup",
-        eco_5_t: "1TB Storage", eco_8_t: "10% Pi Discount", eco_9_t: "HKWB · Internet Bank", eco_10_t: "SK·KT·LG A/S",
+        eco_1_t: "Ultra-Light Frame",
+        eco_2_t: "36h Battery",
+        eco_3_t: "Multifocal·Tint",
+        eco_4_t: "Blood Checkup",
+        eco_5_t: "1TB Storage",
+        eco_8_t: "10% Pi Discount",
+        eco_9_t: "HKWB · Internet Bank",
+        eco_10_t: "SK·KT·LG A/S",
         calc_title: "Pi Payment 10% Discount Calculator",
         calc_cta: "Apply Pi 10% Discount Right Here",
         calc_fmt: ["Original", "10% Discount", "Final Pay"],
         calc_applied_msg: "✅ Pi Payment 10% discount has been applied right here on this screen!",
         asi_bbini_title: "🤖 ASI Bbini (Customer Concierge)",
-        bbini_welcome: "Hello! I am <strong>ASI Bbini</strong>, your HK Nexus Smart Glasses concierge. Ask about our 4 models, SK·KT·LG A/S, 10% Pi discount, Whitepaper 50, FAQ 20, or HKWB & HK Internet Bank.",
+        bbini_welcome: "Hello! I am <strong>ASI Bbini</strong>, your dedicated HK Nexus Smart Glasses concierge. Ask anything about our 4 models (Basic, Haeon, Raon, Nurion), SK·KT·LG A/S, 10% Pi discount, Whitepaper 50, FAQ 20, or HKWB & HK Internet Bank.",
         bbini_ph: "e.g., Tell me about Smart Glasses A/S or deposit interest rates",
         btn_ask: "Ask",
         yt_label: "▶️ Official YouTube (@Hyekong2026)",
@@ -938,40 +995,555 @@
         menu_aml: "🛡️ AML / KYC Security",
         menu_mica: "🇪🇺 MiCA Compliance Security",
         menu_clarity: "🇺🇸 CLARITY Act Security",
-        doc_aml_body: "AML / KYC Security: FATF-aligned KYC, 6-step facial & ID check, FDS anomaly detection, and encrypted pattern lock.",
-        doc_mica_body: "EU MiCA Security: 100% reserve verification, segregated reserve custody, user redemption protection, and disclosure.",
-        doc_clarity_body: "US CLARITY Act Security: Clear classification of digital assets, transparent governance, and segregated custody.",
-        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Chairman: Lee Jae-wan (Hyekong) · Referral: ljw2358 · Support: support@hkwb.world",
-        wp_prefix: "Whitepaper",
-        faq_prefix: "FAQ"
+        doc_aml_body: "AML / KYC Anti-Money Laundering & Identity Security: Applies FATF-aligned KYC, 6-pose facial & ID verification, FDS anomaly detection, and encrypted pattern lock to safeguard digital asset transactions.",
+        doc_mica_body: "EU MiCA Regulation Security: Enforces 100% reserve verification, segregated reserve custody, user redemption protection, and full disclosure standards.",
+        doc_clarity_body: "US CLARITY Act Digital Asset Security: Ensures clear classification of digital commodities and payment assets, decentralized governance transparency, and segregated custody.",
+        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Chairman: Lee Jae-wan (Hyekong) · Referral: ljw2358 · Support: support@hkwb.world"
+      },
+      ja: {
+        brand_nexus: "HK ネクサス",
+        hero_headline: "手の中の技術で世界をつなぐ HK ネクサス スマートグラス",
+        ref_label: "紹介コード: ljw2358",
+        lineup_title: "スマートグラス4種ラインナップ",
+        tab_basic: "基本", tab_haeon: "ヘオン", tab_raon: "ラオン", tab_nurion: "ヌリオン",
+        desc_basic: "基本スマートグラス · 超軽量フレーム · 写真・動画撮影および音声連携対応",
+        desc_haeon: "ヘオン(Haeon)スマートグラス · 高輝度屋外ARディスプレイ · リアルタイム字幕・道案内特化",
+        desc_raon: "ラオン(Raon)スマートグラス · デュアルマイクノイズキャンセリング · リモート業務・多言語会議対応",
+        desc_nurion: "ヌリオン(Nurion)スマートグラス · 生体・パターン認証 · HKWB・HKインターネット銀行決済",
+        eco_section_title: "HK ネクサス 8大核心ハブ (2×4)",
+        eco_1_t: "超軽量フレーム",
+        eco_2_t: "36時間バッテリー",
+        eco_3_t: "多焦点・調光",
+        eco_4_t: "血液健康診断",
+        eco_5_t: "1TB大容量",
+        eco_8_t: "Pi決済 10%割引",
+        eco_9_t: "HKWB・ネット銀行",
+        eco_10_t: "SK·KT·LG A/S",
+        calc_title: "Pi決済10%割引計算機",
+        calc_cta: "Pi 10%割引をこの画面で即時適用",
+        calc_fmt: ["元金", "10%割引額", "最終支払金額"],
+        calc_applied_msg: "✅ Pi決済10%割引がこの画面で即時適用されました！",
+        asi_bbini_title: "🤖 ASI 삐니 (カスタマー案内秘書)",
+        bbini_welcome: "こんにちは！HK ネクサス スマートグラス専任の<strong>ASI 삐니</strong>です。4種ラインナップ、SK·KT·LG A/S、Pi 10%割引、白書50選・FAQ20選、HKWB・HKインターネット銀行連携について何でもお尋ねください。",
+        bbini_ph: "例：スマートグラスのA/S方法や預金利率を教えて",
+        btn_ask: "質問",
+        yt_label: "▶️ 公式YouTube (@Hyekong2026)",
+        tt_label: "🎵 公式TikTok (@hyekong2025)",
+        bank_section_title: "🏦 銀行移動 (HKWB · HKインターネット銀行)",
+        btn_go_hkwb: "HKWB へ移動",
+        btn_go_hkbank: "HKインターネット銀行へ移動",
+        side_group_nav: "クイックメニュー",
+        side_group_docs: "白書 · FAQ · グローバル規制セキュリティ",
+        menu_lineup: "👓 スマートグラス4種ラインナップ",
+        menu_eco: "⚡ HK ネクサス 8大核心ハブ (2×4)",
+        menu_calc: "π Pi決済10%割引計算機",
+        menu_bbini: "🤖 ASI 삐니 カスタマー案内",
+        menu_bank: "🏦 銀行移動 (HKWB · HKインターネット銀行)",
+        menu_wp: "📘 白書50選 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20選 (よくある質問)",
+        menu_aml: "🛡️ AML / KYC セキュリティ",
+        menu_mica: "🇪🇺 MiCA (ミカ) セキュリティ",
+        menu_clarity: "🇺🇸 CLARITY セキュリティ",
+        doc_aml_body: "AML / KYC マネーロンダリング防止・本人確認セキュリティ：FATF基準のKYC、6段階顔・身分証認証、異常取引検知(FDS)および暗号化パターンロックを適用します。",
+        doc_mica_body: "EU MiCA暗号資産市場法準拠セキュリティ：準備金100%透明検証、準備資産分別管理、償還権保護および開示義務を遵守します。",
+        doc_clarity_body: "米国CLARITY法準拠セキュリティ：デジタル資産の明確な法的分類、分散型ガバナンス透明性および顧客資産分別管理を遵守します。",
+        footer_line1: "HK ネクサス スマートグラス · HKWB · HKインターネット銀行 | 総裁: 李在完 (혜공) · 紹介コード: ljw2358 · サポート: support@hkwb.world"
+      },
+      "zh-CN": {
+        brand_nexus: "HK 넥서스",
+        hero_headline: "以掌中科技连接世界的 HK 넥서스 智能眼镜",
+        ref_label: "推荐人: ljw2358",
+        lineup_title: "智能眼镜4款产品阵容",
+        tab_basic: "基本款", tab_haeon: "海温", tab_raon: "罗温", tab_nurion: "努里温",
+        desc_basic: "基本智能眼镜 · 超轻镜架 · 照片视频拍摄及语音联动",
+        desc_haeon: "海温(Haeon)智能眼镜 · 高亮户外AR显示 · 实时字幕与导航",
+        desc_raon: "罗温(Raon)智能眼镜 · 双麦克风降噪 · 远程办公及多语言会议",
+        desc_nurion: "努里温(Nurion)智能眼镜 · 生物与图案安全认证 · HKWB与HK互联网银行直付",
+        eco_section_title: "HK 넥서스 8大核心枢纽 (2×4)",
+        eco_1_t: "超轻镜架",
+        eco_2_t: "36小时续航",
+        eco_3_t: "多焦点·变色",
+        eco_4_t: "血液健康体检",
+        eco_5_t: "1TB大容量",
+        eco_8_t: "Pi支付 10%优惠",
+        eco_9_t: "HKWB·互联网银行",
+        eco_10_t: "SK·KT·LG 售后",
+        calc_title: "Pi支付10%折扣计算器",
+        calc_cta: "在此页面立即应用Pi 10%折扣",
+        calc_fmt: ["原价", "10%折扣额", "最终实付"],
+        calc_applied_msg: "✅ Pi支付10%折扣已在此页面立即生效！",
+        asi_bbini_title: "🤖 ASI 삐니 (客户向导助手)",
+        bbini_welcome: "您好！我是 HK 넥서스 智能眼镜专属助手 <strong>ASI 삐니</strong>。有关智能眼镜4款型号、SK·KT·LG售后、Pi 10%折扣、白皮书50选、FAQ 20选及HKWB·HK互联网银行联动，欢迎随时提问。",
+        bbini_ph: "例如：请告诉我智能眼镜售后服务或存款利率",
+        btn_ask: "提问",
+        yt_label: "▶️ 官方 YouTube (@Hyekong2026)",
+        tt_label: "🎵 官方 TikTok (@hyekong2025)",
+        bank_section_title: "🏦 银行跳转 (HKWB · HK互联网银行)",
+        btn_go_hkwb: "前往 HKWB",
+        btn_go_hkbank: "前往 HK互联网银行",
+        side_group_nav: "快捷菜单",
+        side_group_docs: "白皮书 · FAQ · 全球合规安全",
+        menu_lineup: "👓 智能眼镜4款产品阵容",
+        menu_eco: "⚡ HK 넥서스 8大核心枢纽 (2×4)",
+        menu_calc: "π Pi支付10%折扣计算器",
+        menu_bbini: "🤖 ASI 삐니 客户向导",
+        menu_bank: "🏦 银行跳转 (HKWB · HK互联网银行)",
+        menu_wp: "📘 白皮书50选 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20选 (常见问题)",
+        menu_aml: "🛡️ AML / KYC 安全",
+        menu_mica: "🇪🇺 MiCA 合规安全",
+        menu_clarity: "🇺🇸 CLARITY 法案安全",
+        doc_aml_body: "AML / KYC 反洗钱与身份认证安全：遵循FATF标准KYC、6步人脸与证件核验、异常交易监测(FDS)及加密图案锁保护资产安全。",
+        doc_mica_body: "欧盟 MiCA 加密资产市场法规安全：执行100%准备金透明核验、准备资产隔离托管及用户赎回权保障。",
+        doc_clarity_body: "美国 CLARITY 法案数字资产合规安全：遵循数字商品与支付资产清晰分类、去中心化治理透明及客户资产隔离托管原则。",
+        footer_line1: "HK 넥서스 智能眼镜 · HKWB · HK互联网银行 | 总裁: 李在完 (혜공) · 推荐码: ljw2358 · 客服: support@hkwb.world"
+      },
+      "zh-TW": {
+        brand_nexus: "HK 넥서스",
+        hero_headline: "以掌中科技連結世界的 HK 넥서스 智慧眼鏡",
+        ref_label: "推薦人: ljw2358",
+        lineup_title: "智慧眼鏡4款產品陣容",
+        tab_basic: "基本款", tab_haeon: "海溫", tab_raon: "羅溫", tab_nurion: "努里溫",
+        desc_basic: "基本智慧眼鏡 · 超輕鏡架 · 照片影片拍攝及語音連動",
+        desc_haeon: "海溫(Haeon)智慧眼鏡 · 高亮戶外AR顯示 · 即時字幕與導航",
+        desc_raon: "羅溫(Raon)智慧眼鏡 · 雙麥克風降噪 · 遠距辦公及多語言會議",
+        desc_nurion: "努里溫(Nurion)智慧眼鏡 · 生物與圖形安全認證 · HKWB與HK網路銀行直付",
+        eco_section_title: "HK 넥서스 8大核心樞紐 (2×4)",
+        eco_1_t: "超輕鏡架",
+        eco_2_t: "36小時續航",
+        eco_3_t: "多焦點·變色",
+        eco_4_t: "血液健康檢查",
+        eco_5_t: "1TB大容量",
+        eco_8_t: "Pi支付 10%優惠",
+        eco_9_t: "HKWB·網路銀行",
+        eco_10_t: "SK·KT·LG 售後",
+        calc_title: "Pi支付10%折扣計算機",
+        calc_cta: "在此頁面立即套用Pi 10%折扣",
+        calc_fmt: ["原價", "10%折扣額", "最終實付"],
+        calc_applied_msg: "✅ Pi支付10%折扣已在此頁面立即套用！",
+        asi_bbini_title: "🤖 ASI 삐니 (客戶嚮導助手)",
+        bbini_welcome: "您好！我是 HK 넥서스 智慧眼鏡專屬助手 <strong>ASI 삐니</strong>。有關智慧眼鏡4款型號、SK·KT·LG售後、Pi 10%折扣、白皮書50選、FAQ 20選及HKWB·HK網路銀行連動，歡迎隨時提問。",
+        bbini_ph: "例如：請告訴我智慧眼鏡售後服務或存款利率",
+        btn_ask: "提問",
+        yt_label: "▶️ 官方 YouTube (@Hyekong2026)",
+        tt_label: "🎵 官方 TikTok (@hyekong2025)",
+        bank_section_title: "🏦 銀行跳轉 (HKWB · HK網路銀行)",
+        btn_go_hkwb: "前往 HKWB",
+        btn_go_hkbank: "前往 HK網路銀行",
+        side_group_nav: "快捷選單",
+        side_group_docs: "白皮書 · FAQ · 全球合規安全",
+        menu_lineup: "👓 智慧眼鏡4款產品陣容",
+        menu_eco: "⚡ HK 넥서스 8大核心樞紐 (2×4)",
+        menu_calc: "π Pi支付10%折扣計算機",
+        menu_bbini: "🤖 ASI 삐니 客戶嚮導",
+        menu_bank: "🏦 銀行跳轉 (HKWB · HK網路銀行)",
+        menu_wp: "📘 白皮書50選 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20選 (常見問題)",
+        menu_aml: "🛡️ AML / KYC 安全",
+        menu_mica: "🇪🇺 MiCA 合規安全",
+        menu_clarity: "🇺🇸 CLARITY 法案安全",
+        doc_aml_body: "AML / KYC 反洗錢與身分認證安全：遵循FATF標準KYC、6步人臉與證件核驗、異常交易監測(FDS)及加密圖形鎖保護資產安全。",
+        doc_mica_body: "歐盟 MiCA 加密資產市場法規安全：執行100%準備金透明核驗、準備資產隔離託管及用戶贖回權保障。",
+        doc_clarity_body: "美國 CLARITY 法案數位資產合規安全：遵循數位商品與支付資產清晰分類、去中心化治理透明及客戶資產隔離託管原則。",
+        footer_line1: "HK 넥서스 智慧眼鏡 · HKWB · HK網路銀行 | 總裁: 李在完 (혜공) · 推薦碼: ljw2358 · 客服: support@hkwb.world"
+      },
+      es: {
+        brand_nexus: "HK Nexus",
+        hero_headline: "HK Nexus Smart Glasses, Conectando el Mundo con la Tecnología en tu Mano",
+        ref_label: "Referido: ljw2358",
+        lineup_title: "Smart Glasses: Gama de 4 Modelos",
+        tab_basic: "Básico", tab_haeon: "Haeon", tab_raon: "Raon", tab_nurion: "Nurion",
+        desc_basic: "Smart Glasses Básico · Montura ultraligera · Foto/Video y voz",
+        desc_haeon: "Smart Glasses Haeon · Pantalla AR exterior · Subtítulos y navegación",
+        desc_raon: "Smart Glasses Raon · Cancelación de ruido dual · Trabajo y reuniones",
+        desc_nurion: "Smart Glasses Nurion · Biometría y patrón · Pago directo HKWB y HK Internet Bank",
+        eco_section_title: "8 Hubs Centrales de HK Nexus (2×4)",
+        eco_1_t: "Montura Ligera",
+        eco_2_t: "Batería 36h",
+        eco_3_t: "Multifocal·Solar",
+        eco_4_t: "Chequeo Sangre",
+        eco_5_t: "Memoria 1TB",
+        eco_8_t: "10% Dto. Pi",
+        eco_9_t: "HKWB · Banco",
+        eco_10_t: "SK·KT·LG A/S",
+        calc_title: "Calculadora de Descuento 10% con Pi",
+        calc_cta: "Aplicar 10% Descuento Pi Aquí Mismo",
+        calc_fmt: ["Importe", "Descuento 10%", "Total a Pagar"],
+        calc_applied_msg: "✅ ¡El descuento del 10% con Pi se aplicó aquí mismo en la pantalla!",
+        asi_bbini_title: "🤖 ASI Bbini (Asistente de Atención)",
+        bbini_welcome: "¡Hola! Soy <strong>ASI Bbini</strong>, su asistente de HK Nexus Smart Glasses. Pregunte sobre los 4 modelos, soporte A/S, 10% descuento Pi, Libro Blanco 50, FAQ 20 o conexión con HKWB y HK Internet Bank.",
+        bbini_ph: "Ej.: ¿Cómo funciona el soporte A/S de Smart Glasses o las tasas?",
+        btn_ask: "Enviar",
+        yt_label: "▶️ YouTube Oficial (@Hyekong2026)",
+        tt_label: "🎵 TikTok Oficial (@hyekong2025)",
+        bank_section_title: "🏦 Ir al Banco (HKWB · HK Internet Bank)",
+        btn_go_hkwb: "Ir a HKWB",
+        btn_go_hkbank: "Ir a HK Internet Bank",
+        side_group_nav: "Accesos Directos",
+        side_group_docs: "Libro Blanco · FAQ · Seguridad Regulatoria",
+        menu_lineup: "👓 Smart Glasses: 4 Modelos",
+        menu_eco: "⚡ 8 Hubs Centrales (2×4)",
+        menu_calc: "π Calculadora 10% Pi",
+        menu_bbini: "🤖 Guía ASI Bbini",
+        menu_bank: "🏦 Ir al Banco (HKWB · HK Internet Bank)",
+        menu_wp: "📘 Libro Blanco 50 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20 (Preguntas Frecuentes)",
+        menu_aml: "🛡️ Seguridad AML / KYC",
+        menu_mica: "🇪🇺 Seguridad MiCA",
+        menu_clarity: "🇺🇸 Seguridad CLARITY Act",
+        doc_aml_body: "Seguridad AML / KYC: Cumplimiento GAFI, verificación facial e identidad en 6 pasos, detección FDS y bloqueo por patrón cifrado.",
+        doc_mica_body: "Seguridad MiCA (UE): Verificación transparente de reservas al 100%, custodia segregada y protección de reembolso.",
+        doc_clarity_body: "Seguridad CLARITY Act (EE. UU.): Clasificación clara de activos digitales, gobernanza transparente y custodia segregada.",
+        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Presidente: Lee Jae-wan (Hyekong) · Referido: ljw2358 · Soporte: support@hkwb.world"
+      },
+      fr: {
+        brand_nexus: "HK Nexus",
+        hero_headline: "HK Nexus Smart Glasses, Connecter le Monde grâce à la Technologie en Main",
+        ref_label: "Parrain : ljw2358",
+        lineup_title: "Smart Glasses : Gamme de 4 Modèles",
+        tab_basic: "Basique", tab_haeon: "Haeon", tab_raon: "Raon", tab_nurion: "Nurion",
+        desc_basic: "Smart Glasses Basique · Monture ultra-légère · Photo/Vidéo et voix",
+        desc_haeon: "Smart Glasses Haeon · Écran AR extérieur · Sous-titres et navigation",
+        desc_raon: "Smart Glasses Raon · Double micro antibruit · Travail et réunions",
+        desc_nurion: "Smart Glasses Nurion · Biométrie et schéma · Paiement direct HKWB et HK Internet Bank",
+        eco_section_title: "8 Hubs Centraux HK Nexus (2×4)",
+        eco_1_t: "Monture Légère",
+        eco_2_t: "Batterie 36h",
+        eco_3_t: "Multifocal·Teinté",
+        eco_4_t: "Bilan Sanguin",
+        eco_5_t: "Stockage 1To",
+        eco_8_t: "Remise Pi 10%",
+        eco_9_t: "HKWB · Banque",
+        eco_10_t: "SK·KT·LG SAV",
+        calc_title: "Calculateur de Remise 10% Paiement Pi",
+        calc_cta: "Appliquer la Remise Pi 10% Ici Même",
+        calc_fmt: ["Montant", "Remise 10%", "Net à Payer"],
+        calc_applied_msg: "✅ La remise Pi de 10% est appliquée immédiatement sur cet écran !",
+        asi_bbini_title: "🤖 ASI Bbini (Conseiller Client)",
+        bbini_welcome: "Bonjour ! Je suis <strong>ASI Bbini</strong>, votre assistant HK Nexus Smart Glasses. Posez vos questions sur les 4 modèles, le SAV, la remise Pi 10%, le Livre Blanc 50, la FAQ 20 ou HKWB & HK Internet Bank.",
+        bbini_ph: "Ex. : Comment fonctionne le SAV Smart Glasses ou les taux ?",
+        btn_ask: "Demander",
+        yt_label: "▶️ YouTube Officiel (@Hyekong2026)",
+        tt_label: "🎵 TikTok Officiel (@hyekong2025)",
+        bank_section_title: "🏦 Accès Banque (HKWB · HK Internet Bank)",
+        btn_go_hkwb: "Aller sur HKWB",
+        btn_go_hkbank: "Aller sur HK Internet Bank",
+        side_group_nav: "Navigation Rapide",
+        side_group_docs: "Livre Blanc · FAQ · Sécurité Réglementaire",
+        menu_lineup: "👓 Smart Glasses : 4 Modèles",
+        menu_eco: "⚡ 8 Hubs Centraux (2×4)",
+        menu_calc: "π Calculateur Remise Pi 10%",
+        menu_bbini: "🤖 Guide Client ASI Bbini",
+        menu_bank: "🏦 Accès Banque (HKWB · HK Internet Bank)",
+        menu_wp: "📘 Livre Blanc 50 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20 (Questions Fréquentes)",
+        menu_aml: "🛡️ Sécurité AML / KYC",
+        menu_mica: "🇪🇺 Sécurité MiCA",
+        menu_clarity: "🇺🇸 Sécurité CLARITY Act",
+        doc_aml_body: "Sécurité AML / KYC : Vérification d'identité conforme au GAFI en 6 étapes, détection FDS et verrouillage par schéma chiffré.",
+        doc_mica_body: "Sécurité MiCA (UE) : Vérification transparente des réserves à 100%, conservation ségréguée et protection des remboursements.",
+        doc_clarity_body: "Sécurité CLARITY Act (US) : Classification claire des actifs numériques, gouvernance transparente et conservation séparée.",
+        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Président : Lee Jae-wan (Hyekong) · Parrain : ljw2358 · Support : support@hkwb.world"
+      },
+      de: {
+        brand_nexus: "HK Nexus",
+        hero_headline: "HK Nexus Smart Glasses – Die Welt verbinden mit Technologie in Ihrer Hand",
+        ref_label: "Empfehlungscode: ljw2358",
+        lineup_title: "Smart Glasses: 4-Modelle-Lineup",
+        tab_basic: "Basis", tab_haeon: "Haeon", tab_raon: "Raon", tab_nurion: "Nurion",
+        desc_basic: "Smart Glasses Basis · Ultraleichter Rahmen · Foto/Video & Sprachsteuerung",
+        desc_haeon: "Smart Glasses Haeon · Outdoor-AR-Display · Untertitel & Navigation",
+        desc_raon: "Smart Glasses Raon · Dual-Mikrofon-Geräuschunterdrückung · Remote & Meetings",
+        desc_nurion: "Smart Glasses Nurion · Biometrie & Musterschutz · Direkte HKWB & HK Internet Bank Zahlung",
+        eco_section_title: "HK Nexus 8 Kern-Hubs (2×4)",
+        eco_1_t: "Leichter Rahmen",
+        eco_2_t: "36h Akku",
+        eco_3_t: "Gleitsicht·Tönung",
+        eco_4_t: "Blut-Checkup",
+        eco_5_t: "1TB Speicher",
+        eco_8_t: "10% Pi-Rabatt",
+        eco_9_t: "HKWB · Internetbank",
+        eco_10_t: "SK·KT·LG A/S",
+        calc_title: "Pi-Zahlung 10% Rabattrechner",
+        calc_cta: "10% Pi-Rabatt direkt hier anwenden",
+        calc_fmt: ["Betrag", "10% Rabatt", "Endbetrag"],
+        calc_applied_msg: "✅ Der 10% Pi-Rabatt wurde direkt auf dieser Seite angewendet!",
+        asi_bbini_title: "🤖 ASI Bbini (Kundenassistent)",
+        bbini_welcome: "Hallo! Ich bin <strong>ASI Bbini</strong>, Ihr HK Nexus Smart Glasses Assistent. Fragen Sie zu unseren 4 Modellen, A/S-Service, 10% Pi-Rabatt, Whitepaper 50, FAQ 20 oder HKWB & HK Internet Bank.",
+        bbini_ph: "z. B. Wie funktioniert der Smart Glasses A/S oder die Zinsen?",
+        btn_ask: "Fragen",
+        yt_label: "▶️ Offizielles YouTube (@Hyekong2026)",
+        tt_label: "🎵 Offizielles TikTok (@hyekong2025)",
+        bank_section_title: "🏦 Zur Bank wechseln (HKWB · HK Internet Bank)",
+        btn_go_hkwb: "Zu HKWB wechseln",
+        btn_go_hkbank: "Zu HK Internet Bank wechseln",
+        side_group_nav: "Schnellzugriff",
+        side_group_docs: "Whitepaper · FAQ · Globale Compliance",
+        menu_lineup: "👓 Smart Glasses: 4 Modelle",
+        menu_eco: "⚡ 8 Kern-Hubs (2×4)",
+        menu_calc: "π Pi 10% Rabattrechner",
+        menu_bbini: "🤖 ASI Bbini Kundenhilfe",
+        menu_bank: "🏦 Zur Bank (HKWB · HK Internet Bank)",
+        menu_wp: "📘 Whitepaper 50",
+        menu_faq: "❓ FAQ 20",
+        menu_aml: "🛡️ AML / KYC Sicherheit",
+        menu_mica: "🇪🇺 MiCA Sicherheit",
+        menu_clarity: "🇺🇸 CLARITY Act Sicherheit",
+        doc_aml_body: "AML / KYC Sicherheit: FATF-konforme Identitätsprüfung in 6 Schritten, FDS-Betrugserkennung und verschlüsselte Mustersperre.",
+        doc_mica_body: "EU MiCA Sicherheit: 100% transparente Reserveprüfung, getrennte Verwahrung und Rückgabeschutz.",
+        doc_clarity_body: "US CLARITY Act Sicherheit: Klare Klassifizierung digitaler Vermögenswerte, transparente Governance und getrennte Verwahrung.",
+        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Präsident: Lee Jae-wan (Hyekong) · Empfehlung: ljw2358 · Support: support@hkwb.world"
+      },
+      ru: {
+        brand_nexus: "HK Nexus",
+        hero_headline: "HK Nexus Smart Glasses — объединяя мир технологиями в ваших руках",
+        ref_label: "Реферальный код: ljw2358",
+        lineup_title: "Smart Glasses: линейка из 4 моделей",
+        tab_basic: "Базовый", tab_haeon: "Хэон", tab_raon: "Раон", tab_nurion: "Нурион",
+        desc_basic: "Smart Glasses Базовый · Сверхлегкая оправа · Фото/Видео и голос",
+        desc_haeon: "Smart Glasses Хэон · Уличный AR-дисплей · Субтитры и навигация",
+        desc_raon: "Smart Glasses Раон · Двойное шумоподавление · Работа и встречи",
+        desc_nurion: "Smart Glasses Нурион · Биометрия и ключ · Прямая оплата HKWB и HK Internet Bank",
+        eco_section_title: "8 ключевых хабов HK Nexus (2×4)",
+        eco_1_t: "Легкая оправа",
+        eco_2_t: "Батарея 36 ч",
+        eco_3_t: "Мультифокус",
+        eco_4_t: "Анализ крови",
+        eco_5_t: "Память 1 ТБ",
+        eco_8_t: "Скидка Pi 10%",
+        eco_9_t: "HKWB · Банк",
+        eco_10_t: "SK·KT·LG A/S",
+        calc_title: "Калькулятор скидки 10% при оплате Pi",
+        calc_cta: "Применить скидку Pi 10% прямо здесь",
+        calc_fmt: ["Сумма", "Скидка 10%", "К оплате"],
+        calc_applied_msg: "✅ Скидка Pi 10% применена прямо на этой странице!",
+        asi_bbini_title: "🤖 ASI Bbini (Помощник клиентов)",
+        bbini_welcome: "Здравствуйте! Я <strong>ASI Bbini</strong>, ваш гид HK Nexus Smart Glasses. Спрашивайте о 4 моделях, сервисе A/S, скидке Pi 10%, Белой книге 50, FAQ 20 и банках HKWB · HK Internet Bank.",
+        bbini_ph: "Например: расскажите о сервисе Smart Glasses или ставках",
+        btn_ask: "Спросить",
+        yt_label: "▶️ Официальный YouTube (@Hyekong2026)",
+        tt_label: "🎵 Официальный TikTok (@hyekong2025)",
+        bank_section_title: "🏦 Переход в банк (HKWB · HK Internet Bank)",
+        btn_go_hkwb: "Перейти в HKWB",
+        btn_go_hkbank: "Перейти в HK Internet Bank",
+        side_group_nav: "Навигация",
+        side_group_docs: "Белая книга · FAQ · Безопасность",
+        menu_lineup: "👓 Smart Glasses: 4 модели",
+        menu_eco: "⚡ 8 ключевых хабов (2×4)",
+        menu_calc: "π Калькулятор скидки Pi 10%",
+        menu_bbini: "🤖 Помощник ASI Bbini",
+        menu_bank: "🏦 Переход в банк (HKWB · HK Internet Bank)",
+        menu_wp: "📘 Белая книга 50 (Whitepaper 50)",
+        menu_faq: "❓ FAQ 20 (Частые вопросы)",
+        menu_aml: "🛡️ Безопасность AML / KYC",
+        menu_mica: "🇪🇺 Безопасность MiCA",
+        menu_clarity: "🇺🇸 Безопасность CLARITY Act",
+        doc_aml_body: "Безопасность AML / KYC: Проверка личности по стандартам FATF в 6 этапов, система FDS и шифрованный графический ключ.",
+        doc_mica_body: "Безопасность MiCA (ЕС): 100% прозрачная проверка резервов, раздельное хранение активов и защита прав погашения.",
+        doc_clarity_body: "Безопасность CLARITY Act (США): Четкая классификация цифровых активов, прозрачное управление и раздельное хранение.",
+        footer_line1: "HK Nexus Smart Glasses · HKWB · HK Internet Bank | Президент: Ли Чжэ Ван (Хегон) · Код: ljw2358 · Поддержка: support@hkwb.world"
+      },
+      ar: {
+        brand_nexus: "HK نيكسوس",
+        hero_headline: "نظارات HK نيكسوس الذكية — نربط العالم بالتقنية بين يديك",
+        ref_label: "رمز الإحالة: ljw2358",
+        lineup_title: "النظارات الذكية: تشكيلة 4 طرازات",
+        tab_basic: "أساسي", tab_haeon: "هايون", tab_raon: "راون", tab_nurion: "نوريون",
+        desc_basic: "النظارات الذكية أساسي · إطار خفيف · تصوير ومساعد صوتي",
+        desc_haeon: "النظارات الذكية هايون · شاشة واقع معزز · ترجمة وملاحة",
+        desc_raon: "النظارات الذكية راون · إلغاء ضوضاء · عمل واجتماعات",
+        desc_nurion: "النظارات الذكية نوريون · أمان بيومتري · دفع مباشر HKWB وبنك HK للإنترنت",
+        eco_section_title: "المراكز الثمانية الأساسية لـ HK نيكسوس (2×4)",
+        eco_1_t: "إطار خفيف",
+        eco_2_t: "بطارية 36 ساعة",
+        eco_3_t: "عدسات متدرجة",
+        eco_4_t: "فحص الدم",
+        eco_5_t: "سعة 1 تيرابايت",
+        eco_8_t: "خصم Pi 10%",
+        eco_9_t: "HKWB · البنك",
+        eco_10_t: "SK·KT·LG A/S",
+        calc_title: "حاسبة خصم 10% للدفع بعملة Pi",
+        calc_cta: "تطبيق خصم Pi 10% هنا مباشرة",
+        calc_fmt: ["المبلغ الأصلي", "خصم 10%", "المبلغ النهائي"],
+        calc_applied_msg: "✅ تم تطبيق خصم Pi بنسبة 10% هنا مباشرة على الصفحة!",
+        asi_bbini_title: "🤖 ASI Bbini (مساعد خدمة العملاء)",
+        bbini_welcome: "مرحبًا! أنا <strong>ASI Bbini</strong> مساعدك لنظارات HK نيكسوس الذكية. اسأل عن الطرازات الأربعة، الصيانة، خصم Pi 10%، الورقة البيضاء 50، الأسئلة الشائعة 20 أو HKWB وبنك HK للإنترنت.",
+        bbini_ph: "مثال: أخبرني عن صيانة النظارات الذكية أو أسعار الفائدة",
+        btn_ask: "اسأل",
+        yt_label: "▶️ يوتيوب الرسمي (@Hyekong2026)",
+        tt_label: "🎵 تيك توك الرسمي (@hyekong2025)",
+        bank_section_title: "🏦 الانتقال إلى البنك (HKWB · بنك HK للإنترنت)",
+        btn_go_hkwb: "الانتقال إلى HKWB",
+        btn_go_hkbank: "الانتقال إلى بنك HK للإنترنت",
+        side_group_nav: "روابط سريعة",
+        side_group_docs: "الورقة البيضاء · الأسئلة الشائعة · الأمان التنظيمي",
+        menu_lineup: "👓 النظارات الذكية: 4 طرازات",
+        menu_eco: "⚡ المراكز الثمانية الأساسية (2×4)",
+        menu_calc: "π حاسبة خصم Pi 10%",
+        menu_bbini: "🤖 دليل عملاء ASI Bbini",
+        menu_bank: "🏦 الانتقال إلى البنك (HKWB · بنك HK للإنترنت)",
+        menu_wp: "📘 الورقة البيضاء 50",
+        menu_faq: "❓ الأسئلة الشائعة 20",
+        menu_aml: "🛡️ أمان AML / KYC",
+        menu_mica: "🇪🇺 أمان MiCA",
+        menu_clarity: "🇺🇸 أمان CLARITY Act",
+        doc_aml_body: "أمان AML / KYC: التحقق من الهوية وفق معايير FATF في 6 خطوات، وكشف الاحتيال FDS وقفل النمط المشفر.",
+        doc_mica_body: "أمان MiCA الأوروبي: تحقق شفاف بنسبة 100% من الاحتياطيات وحفظ منفصل للأصول وحماية الاسترداد.",
+        doc_clarity_body: "أمان CLARITY Act الأمريكي: تصنيف واضح للأصول الرقمية وحوكمة شفافة وحفظ منفصل لأصول العملاء.",
+        footer_line1: "نظارات HK نيكسوس الذكية · HKWB · بنك HK للإنترنت | الرئيس: لي جاي وان (هيكونغ) · رمز الإحالة: ljw2358 · الدعم: support@hkwb.world"
       }
     };
 
-    const LANG_PROFILES = {
-      ja: { brand: "HK ネクサス", head: "手の中の技術で世界をつなぐ HK ネクサス スマートグラス", ask: "質問", hkwb: "HKWB へ移動", hkbank: "HKインターネット銀行へ移動", wp: "白書", faq: "FAQ" },
-      "zh-CN": { brand: "HK 넥서스", head: "以掌中科技连接世界的 HK 넥서스 智能眼镜", ask: "提问", hkwb: "前往 HKWB", hkbank: "前往 HK互联网银行", wp: "白皮书", faq: "FAQ" },
-      "zh-TW": { brand: "HK 넥서스", head: "以掌中科技連結世界的 HK 넥서스 智慧眼鏡", ask: "提問", hkwb: "前往 HKWB", hkbank: "前往 HK網路銀行", wp: "白皮書", faq: "FAQ" },
-      es: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Conectando el Mundo con la Tecnología en tu Mano", ask: "Enviar", hkwb: "Ir a HKWB", hkbank: "Ir a HK Internet Bank", wp: "Libro Blanco", faq: "FAQ" },
-      fr: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Connecter le Monde grâce à la Technologie en Main", ask: "Demander", hkwb: "Aller sur HKWB", hkbank: "Aller sur HK Internet Bank", wp: "Livre Blanc", faq: "FAQ" },
-      de: { brand: "HK Nexus", head: "HK Nexus Smart Glasses – Die Welt verbinden mit Technologie in Ihrer Hand", ask: "Fragen", hkwb: "Zu HKWB wechseln", hkbank: "Zu HK Internet Bank wechseln", wp: "Whitepaper", faq: "FAQ" },
-      ru: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — объединяя мир технологиями в ваших руках", ask: "Спросить", hkwb: "Перейти в HKWB", hkbank: "Перейти в HK Internet Bank", wp: "Белая книга", faq: "FAQ" },
-      ar: { brand: "HK نيكسوس", head: "نظارات HK نيكسوس الذكية — نربط العالم بالتقنية بين يديك", ask: "اسأل", hkwb: "الانتقال إلى HKWB", hkbank: "الانتقال إلى بنك HK للإنترنت", wp: "الورقة البيضاء", faq: "FAQ" },
-      it: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Connettere il Mondo con la Tecnologia in Mano", ask: "Chiedi", hkwb: "Vai a HKWB", hkbank: "Vai a HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      pt: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Conectando o Mundo com a Tecnologia na Sua Mão", ask: "Perguntar", hkwb: "Ir para HKWB", hkbank: "Ir para HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      hi: { brand: "HK नेक्सस", head: "HK नेक्सस स्मार्ट ग्लास — आपके हाथ की तकनीक से दुनिया को जोड़ना", ask: "पूछें", hkwb: "HKWB पर जाएं", hkbank: "HK इंटरनेट बैंक पर जाएं", wp: "श्वेतपत्र", faq: "FAQ" },
-      vi: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Kết nối Thế giới bằng Công nghệ trong Tầm tay", ask: "Hỏi", hkwb: "Đến HKWB", hkbank: "Đến Ngân hàng Internet HK", wp: "Sách trắng", faq: "FAQ" },
-      th: { brand: "HK เน็กซัส", head: "HK เน็กซัส สมาร์ทกลาส เชื่อมต่อโลกด้วยเทคโนโลยีในมือคุณ", ask: "ถาม", hkwb: "ไปที่ HKWB", hkbank: "ไปที่ธนาคารอินเทอร์เน็ต HK", wp: "สมุดปกขาว", faq: "FAQ" },
-      id: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Menghubungkan Dunia dengan Teknologi di Tangan Anda", ask: "Tanya", hkwb: "Ke HKWB", hkbank: "Ke HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      ms: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Menghubungkan Dunia dengan Teknologi di Tangan Anda", ask: "Tanya", hkwb: "Ke HKWB", hkbank: "Ke HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      tr: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Avucunuzdaki Teknolojiyle Dünyayı Birleştiriyor", ask: "Sor", hkwb: "HKWB'ye Git", hkbank: "HK İnternet Bankasına Git", wp: "Whitepaper", faq: "FAQ" },
-      nl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, de Wereld Verbinden met Technologie in Uw Hand", ask: "Vraag", hkwb: "Ga naar HKWB", hkbank: "Ga naar HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      pl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Łączymy Świat Technologią w Twojej Dłoni", ask: "Zapytaj", hkwb: "Przejdź do HKWB", hkbank: "Przejdź do HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      uk: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — об'єднуючи світ технологіями у ваших руках", ask: "Запитати", hkwb: "Перейти до HKWB", hkbank: "Перейти до HK Internet Bank", wp: "Whitepaper", faq: "FAQ" },
-      he: { brand: "HK נקסוס", head: "HK נקסוס Smart Glasses — מחברים את העולם עם טכנולוגיה בכף ידך", ask: "שאל", hkwb: "עבור ל-HKWB", hkbank: "עבור לבנק האינטרנט HK", wp: "Whitepaper", faq: "FAQ" },
-      fa: { brand: "HK نکسوس", head: "HK نکسوس Smart Glasses — اتصال جهان با فناوری در دستان شما", ask: "بپرسید", hkwb: "رفتن به HKWB", hkbank: "رفتن به بانک اینترنتی HK", wp: "Whitepaper", faq: "FAQ" },
-      ur: { brand: "HK نیکسس", head: "HK نیکسس Smart Glasses — آپ کے ہاتھ کی ٹیکنالوجی سے دنیا کو جوڑنا", ask: "پوچھیں", hkwb: "HKWB پر جائیں", hkbank: "HK انٹرنیٹ بینک پر جائیں", wp: "Whitepaper", faq: "FAQ" }
+    const LANG_NATIVE_OVERRIDES = {
+      it: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Connettere il Mondo con la Tecnologia in Mano", ask: "Chiedi", hkwb: "Vai a HKWB", hkbank: "Vai a HK Internet Bank" },
+      pt: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Conectando o Mundo com a Tecnologia na Sua Mão", ask: "Perguntar", hkwb: "Ir para HKWB", hkbank: "Ir para HK Internet Bank" },
+      hi: { brand: "HK नेक्सस", head: "HK नेक्सस स्मार्ट ग्लास — आपके हाथ की तकनीक से दुनिया को जोड़ना", ask: "पूछें", hkwb: "HKWB पर जाएं", hkbank: "HK इंटरनेट बैंक पर जाएं" },
+      vi: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Kết nối Thế giới bằng Công nghệ trong Tầm tay", ask: "Hỏi", hkwb: "Đến HKWB", hkbank: "Đến Ngân hàng Internet HK" },
+      th: { brand: "HK เน็กซัส", head: "HK เน็กซัส สมาร์ทกลาส เชื่อมต่อโลกด้วยเทคโนโลยีในมือคุณ", ask: "ถาม", hkwb: "ไปที่ HKWB", hkbank: "ไปที่ธนาคารอินเทอร์เน็ต HK" },
+      id: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Menghubungkan Dunia dengan Teknologi di Tangan Anda", ask: "Tanya", hkwb: "Ke HKWB", hkbank: "Ke HK Internet Bank" },
+      ms: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Menghubungkan Dunia dengan Teknologi di Tangan Anda", ask: "Tanya", hkwb: "Ke HKWB", hkbank: "Ke HK Internet Bank" },
+      tr: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, Avucunuzdaki Teknolojiyle Dünyayı Birleştiriyor", ask: "Sor", hkwb: "HKWB'ye Git", hkbank: "HK İnternet Bankasına Git" },
+      nl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses, de Wereld Verbinden met Technologie in Uw Hand", ask: "Vraag", hkwb: "Ga naar HKWB", hkbank: "Ga naar HK Internet Bank" },
+      pl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Łączymy Świat Technologią w Twojej Dłoni", ask: "Zapytaj", hkwb: "Przejdź do HKWB", hkbank: "Przejdź do HK Internet Bank" },
+      uk: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — об'єднуючи світ технологіями у ваших руках", ask: "Запитати", hkwb: "Перейти до HKWB", hkbank: "Перейти до HK Internet Bank" },
+      sv: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Kopplar samman världen med teknik i din hand", ask: "Fråga", hkwb: "Gå till HKWB", hkbank: "Gå till HK Internet Bank" },
+      no: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Kobler verden sammen med teknologi i din hånd", ask: "Spør", hkwb: "Gå til HKWB", hkbank: "Gå til HK Internet Bank" },
+      da: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Forbinder verden med teknologi i din hånd", ask: "Spørg", hkwb: "Gå til HKWB", hkbank: "Gå til HK Internet Bank" },
+      fi: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Yhdistää maailman kädessäsi olevalla teknologialla", ask: "Kysy", hkwb: "Siirry HKWB:hen", hkbank: "Siirry HK Internet Bankiin" },
+      el: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Συνδέοντας τον Κόσμο με την Τεχνολογία στο Χέρι σας", ask: "Ρωτήστε", hkwb: "Μετάβαση στο HKWB", hkbank: "Μετάβαση στην HK Internet Bank" },
+      cs: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Propojujeme svět technologií ve vaší dlani", ask: "Zeptat se", hkwb: "Přejít na HKWB", hkbank: "Přejít do HK Internet Bank" },
+      hu: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Összekötjük a világot a kezében lévő technológiával", ask: "Kérdezzen", hkwb: "Ugrás a HKWB-re", hkbank: "Ugrás a HK Internet Bankba" },
+      ro: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Conectăm Lumea cu Tehnologia din Mâna Ta", ask: "Întreabă", hkwb: "Mergi la HKWB", hkbank: "Mergi la HK Internet Bank" },
+      bg: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Свързваме света с технологията във вашата ръка", ask: "Попитай", hkwb: "Към HKWB", hkbank: "Към HK Internet Bank" },
+      hr: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Povezujemo svijet tehnologijom u vašoj ruci", ask: "Pitaj", hkwb: "Idi na HKWB", hkbank: "Idi na HK Internet Bank" },
+      sr: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Повезујемо свет технологијом у вашој руци", ask: "Питај", hkwb: "Иди на HKWB", hkbank: "Иди на HK Internet Bank" },
+      sk: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Spájame svet technológiou vo vašej dlani", ask: "Opýtať sa", hkwb: "Prejsť na HKWB", hkbank: "Prejsť do HK Internet Bank" },
+      sl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Povezujemo svet s tehnologijo v vaši roki", ask: "Vprašaj", hkwb: "Pojdi na HKWB", hkbank: "Pojdi na HK Internet Bank" },
+      lt: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Sujungiame pasaulį technologijomis jūsų rankoje", ask: "Klausti", hkwb: "Eiti į HKWB", hkbank: "Eiti į HK Internet Bank" },
+      lv: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Savienojam pasauli ar tehnoloģijām jūsu rokā", ask: "Jautāt", hkwb: "Doties uz HKWB", hkbank: "Doties uz HK Internet Bank" },
+      et: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Ühendame maailma sinu käes oleva tehnoloogiaga", ask: "Küsi", hkwb: "Mine HKWB-sse", hkbank: "Mine HK Internet Banki" },
+      he: { brand: "HK נקסוס", head: "HK נקסוס Smart Glasses — מחברים את העולם עם טכנולוגיה בכף ידך", ask: "שאל", hkwb: "עבור ל-HKWB", hkbank: "עבור לבנק האינטרנט HK" },
+      fa: { brand: "HK نکسوس", head: "HK نکسوس Smart Glasses — اتصال جهان با فناوری در دستان شما", ask: "بپرسید", hkwb: "رفتن به HKWB", hkbank: "رفتن به بانک اینترنتی HK" },
+      ur: { brand: "HK نیکسس", head: "HK نیکسس Smart Glasses — آپ کے ہاتھ کی ٹیکنالوجی سے دنیا کو جوڑنا", ask: "پوچھیں", hkwb: "HKWB پر جائیں", hkbank: "HK انٹرنیٹ بینک پر جائیں" },
+      bn: { brand: "HK নেক্সাস", head: "HK নেক্সাস Smart Glasses — আপনার হাতের প্রযুক্তিতে বিশ্বকে সংযুক্ত করা", ask: "জিজ্ঞাসা করুন", hkwb: "HKWB-এ যান", hkbank: "HK ইন্টারনেট ব্যাংকে যান" },
+      ta: { brand: "HK நெக்ஸஸ்", head: "HK நெக்ஸஸ் Smart Glasses — உங்கள் கையில் உள்ள தொழில்நுட்பத்தால் உலகை இணைக்கிறது", ask: "கேள்", hkwb: "HKWB செல்லவும்", hkbank: "HK இணைய வங்கிக்குச் செல்லவும்" },
+      te: { brand: "HK నెక్సస్", head: "HK నెక్సస్ Smart Glasses — మీ చేతిలోని సాంకేతికతతో ప్రపంచాన్ని అనుసంధానిస్తోంది", ask: "అడగండి", hkwb: "HKWB కి వెళ్ళండి", hkbank: "HK ఇంటర్నెట్ బ్యాంక్ కి వెళ్ళండి" },
+      mr: { brand: "HK नेक्सस", head: "HK नेक्सस Smart Glasses — तुमच्या हातातील तंत्रज्ञानाने जगाला जोडणे", ask: "विचारा", hkwb: "HKWB वर जा", hkbank: "HK इंटरनेट बँकेवर जा" },
+      gu: { brand: "HK નેક્સસ", head: "HK નેક્સસ Smart Glasses — તમારા હાથની ટેકનોલોજીથી વિશ્વને જોડવું", ask: "પૂછો", hkwb: "HKWB પર જાઓ", hkbank: "HK ઇન્ટરનેટ બેંક પર જાઓ" },
+      kn: { brand: "HK ನೆಕ್ಸಸ್", head: "HK ನೆಕ್ಸಸ್ Smart Glasses — ನಿಮ್ಮ ಕೈಯಲ್ಲಿರುವ ತಂತ್ರಜ್ಞಾನದೊಂದಿಗೆ ಜಗತ್ತನ್ನು ಸಂಪರ್ಕಿಸುವುದು", ask: "ಕೇಳಿ", hkwb: "HKWB ಗೆ ಹೋಗಿ", hkbank: "HK ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕ್ ಗೆ ಹೋಗಿ" },
+      ml: { brand: "HK നെക്സസ്", head: "HK നെക്സസ് Smart Glasses — നിങ്ങളുടെ കൈയിലെ സാങ്കേതികവിദ്യയിലൂടെ ലോകത്തെ ബന്ധിപ്പിക്കുന്നു", ask: "ചോദിക്കുക", hkwb: "HKWB-ലേക്ക് പോകുക", hkbank: "HK ഇന്റർനെറ്റ് ബാങ്കിലേക്ക് പോകുക" },
+      pa: { brand: "HK ਨੈਕਸਸ", head: "HK ਨੈਕਸਸ Smart Glasses — ਤੁਹਾਡੇ ਹੱਥ ਦੀ ਤਕਨਾਲੋਜੀ ਨਾਲ ਦੁਨੀਆ ਨੂੰ ਜੋੜਨਾ", ask: "ਪੁੱਛੋ", hkwb: "HKWB 'ਤੇ ਜਾਓ", hkbank: "HK ਇੰਟਰਨੈੱਟ ਬੈਂਕ 'ਤੇ ਜਾਓ" },
+      tl: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Pag-uugnay sa Mundo gamit ang Teknolohiya sa Iyong Kamay", ask: "Magtanong", hkwb: "Pumunta sa HKWB", hkbank: "Pumunta sa HK Internet Bank" },
+      my: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — သင့်လက်ထဲရှိ နည်းပညာဖြင့် ကမ္ဘာကြီးကို ချိတ်ဆက်ခြင်း", ask: "မေးမြန်းရန်", hkwb: "HKWB သို့သွားရန်", hkbank: "HK အင်တာနက်ဘဏ်သို့သွားရန်" },
+      km: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — ភ្ជាប់ពិភពលោកជាមួយបច្ចេកវិទ្យានៅក្នុងដៃរបស់អ្នក", ask: "សួរ", hkwb: "ទៅកាន់ HKWB", hkbank: "ទៅកាន់ធនាគារអ៊ីនធឺណិត HK" },
+      lo: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — ເຊື່ອມຕໍ່ໂລກດ້ວຍເຕັກໂນໂລຊີໃນມືຂອງທ່ານ", ask: "ຖາມ", hkwb: "ໄປທີ່ HKWB", hkbank: "ໄປທີ່ທະນາຄານອິນເຕີເນັດ HK" },
+      mn: { brand: "HK Нексус", head: "HK Нексус Smart Glasses — Гарын тань технологиор дэлхийг холбоно", ask: "Асуух", hkwb: "HKWB руу очих", hkbank: "HK Интернэт Банк руу очих" },
+      kk: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Қолыңыздағы технологиямен әлемді байланыстыру", ask: "Сұрау", hkwb: "HKWB-ге өту", hkbank: "HK Интернет Банкіне өту" },
+      uz: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Qo‘lingizdagi texnologiya bilan dunyoni bog‘lash", ask: "So‘rash", hkwb: "HKWB ga o‘tish", hkbank: "HK Internet Bank ga o‘tish" },
+      sw: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Kuunganisha Dunia kwa Teknolojia Mkononi Mwako", ask: "Uliza", hkwb: "Nenda HKWB", hkbank: "Nenda Benki ya Mtandao ya HK" },
+      am: { brand: "HK ኔክሰስ", head: "HK ኔክሰስ Smart Glasses — በእጅዎ ባለው ቴክኖሎጂ ዓለምን ማገናኘት", ask: "ጠይቅ", hkwb: "ወደ HKWB ሂድ", hkbank: "ወደ HK ኢንተርኔት ባንክ ሂድ" },
+      yo: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Sisopọ Agbaye pẹlu Imọ-ẹrọ ni Ọwọ Rẹ", ask: "Beere", hkwb: "Lọ si HKWB", hkbank: "Lọ si Banki Intanẹẹti HK" },
+      zu: { brand: "HK Nexus", head: "HK Nexus Smart Glasses — Ukuxhumanisa Umhlaba Ngobuchwepheshe Esandleni Sakho", ask: "Buza", hkwb: "Iya ku-HKWB", hkbank: "Iya ku-HK Internet Bank" },
+      hy: { brand: "HK Նեքսուս", head: "HK Նեքսուս Smart Glasses — Կապելով աշխարհը ձեր ձեռքում գտնվող տեխնոլոգիայով", ask: "Հարցնել", hkwb: "Անցնել HKWB", hkbank: "Անցնել HK Ինտերնետ Բանկ" }
     };
 
+    function getDictForLang(langCode) {
+      if (BASE_TRANSLATIONS[langCode]) return BASE_TRANSLATIONS[langCode];
+      const ov = LANG_NATIVE_OVERRIDES[langCode];
+      if (!ov) return BASE_TRANSLATIONS.en;
+      return Object.assign({}, BASE_TRANSLATIONS.en, {
+        brand_nexus: ov.brand,
+        hero_headline: ov.head,
+        btn_ask: ov.ask,
+        btn_go_hkwb: ov.hkwb,
+        btn_go_hkbank: ov.hkbank
+      });
+    }
+
+    let currentLineupKey = "basic";
+    let currentLangCode = "ko";
+
+    function applyNexusLanguage(langCode) {
+      const meta = NEXUS_60_LANGUAGES.find(l => l.code === langCode) || NEXUS_60_LANGUAGES[0];
+      currentLangCode = meta.code;
+      const dict = getDictForLang(meta.code);
+
+      document.documentElement.lang = meta.code;
+      document.documentElement.dir = meta.dir;
+      try { localStorage.setItem("hk_nexus_lang", meta.code); } catch (_) {}
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      const descBox = document.getElementById("lineupDescBox");
+      if (descBox) {
+        const dKey = "desc_" + currentLineupKey;
+        descBox.textContent = dict[dKey] || BASE_TRANSLATIONS.ko[dKey];
+      }
+
+      const bbiniOut = document.getElementById("asiBbiniOutput");
+      if (bbiniOut && dict.bbini_welcome) {
+        bbiniOut.innerHTML = dict.bbini_welcome;
+      }
+      const bbiniIn = document.getElementById("asiBbiniInput");
+      if (bbiniIn && dict.bbini_ph) {
+        bbiniIn.placeholder = dict.bbini_ph;
+      }
+
+      updatePiDiscount();
+    }
+
+    // 3. 왼쪽 측면 사이드바 & 양파 껍질식 단독 아코디언 제어
+    const openDrawerBtn = document.getElementById("openDrawerBtn");
+    const nexusLeftSidebar = document.getElementById("nexusLeftSidebar");
+    const drawerBackdrop = document.getElementById("drawerBackdrop");
+
+    function openNexusDrawer() {
+      if (nexusLeftSidebar) nexusLeftSidebar.classList.add("open");
+      if (drawerBackdrop) drawerBackdrop.classList.add("open");
+      if (openDrawerBtn) openDrawerBtn.setAttribute("aria-expanded", "true");
+    }
+    function closeNexusDrawer() {
+      if (nexusLeftSidebar) nexusLeftSidebar.classList.remove("open");
+      if (drawerBackdrop) drawerBackdrop.classList.remove("open");
+      if (openDrawerBtn) openDrawerBtn.setAttribute("aria-expanded", "false");
+    }
+    if (openDrawerBtn) {
+      openDrawerBtn.addEventListener("click", () => {
+        const isOpen = nexusLeftSidebar && nexusLeftSidebar.classList.contains("open");
+        if (isOpen) closeNexusDrawer();
+        else openNexusDrawer();
+      });
+    }
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeNexusDrawer();
+    });
+
+    function toggleDocPanel(triggerBtn, panelId) {
+      const target = document.getElementById(panelId);
+      if (!target) return;
+      const wasOpen = target.classList.contains("open");
+
+      document.querySelectorAll(".sidebar-doc-panel").forEach(p => {
+        p.classList.remove("open");
+        p.scrollTop = 0;
+      });
+      document.querySelectorAll(".acc-trigger").forEach(b => b.classList.remove("active-acc"));
+
+      if (!wasOpen) {
+        target.classList.add("open");
+        if (triggerBtn) triggerBtn.classList.add("active-acc");
+        setTimeout(() => {
+          if (triggerBtn && nexusLeftSidebar) {
+            triggerBtn.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }, 40);
+      }
+    }
+
+    // 4. 백서 50선 & FAQ 20선 수록
     const WHITEPAPER_50_TOPICS = [
       "HK 넥서스 스마트 글래스 비전: 손안의 기술로 세계를 연결하는 차세대 웨어러블",
       "초경량 인체공학 프레임 설계 및 장시간 착용 밸런스 구조",
@@ -1033,10 +1605,10 @@
       "Q5. 저장 용량과 촬영 기능은 어떤가요? — 1TB 내장 메모리로 사진·동영상 및 백그라운드 촬영을 지원합니다.",
       "Q6. 몇 개 언어를 통역할 수 있나요? — 한국어·영어·일본어·중국어 등 60개국어 실시간 통역을 지원합니다.",
       "Q7. 스마트 글래스 4종 라인업은 어떻게 다른가요? — 기본, 해온(야외 AR), 라온(비즈니스), 누리온(플래그십 금융)으로 구성됩니다.",
-      "Q8. 파이(Pi) 결제 시 10% 할인은 어떻게 받나요? — 계산기에 원금을 입력하고 적용 버튼을 누르면 즉시 10%가 차감됩니다.",
-      "Q9. 고장 시 A/S는 어디서 받나요? — 전국 SK·KT·LG 통신 3사 매장 및 support@hkwb.world 에서 지원합니다.",
+      "Q8. 파이(Pi) 결제 시 10% 할인은 어떻게 받나요? — 계산기에 원금을 입력하고 '파이(Pi) 10% 할인 바로 적용하기'를 누르면 즉시 10%가 차감됩니다.",
+      "Q9. 고장 시 A/S는 어디서 받나요? — 전국 SK·KT·LG 통신 3사 매장 및 공식 고객지원(support@hkwb.world)에서 지원합니다.",
       "Q10. ASI 삐니는 어떤 역할을 하나요? — 24시간 음성 명령으로 통역, 촬영, 금융 이체, 길안내를 돕는 전담 비서입니다.",
-      "Q11. HKWB와 HK 인터넷 은행은 바로 연결되나요? — 네, 하단 '은행 이동' 버튼에서 즉시 연동됩니다.",
+      "Q11. HKWB와 HK 인터넷 은행은 바로 연결되나요? — 네, 하단 '은행 이동' 버튼과 스마트 글래스 지갑에서 즉시 연동됩니다.",
       "Q12. 예치 이율은 어떻게 적용되나요? — 6개월~5년 기간별 기본 이율에 HKWB는 +2%p 우대 이율이 더해집니다.",
       "Q13. 중도 해지 시 불이익이 있나요? — 중도 해지 시에도 약정된 2% 기본 이율이 투명하게 지급됩니다.",
       "Q14. 분실하거나 도난당하면 내 자산은 안전한가요? — 생체·패턴 잠금으로 보호되며 5일 안전 검증 후 재발급됩니다.",
@@ -1048,123 +1620,19 @@
       "Q20. 공식 문의 이메일은 어디인가요? — support@hkwb.world 로 언제든 문의하실 수 있습니다."
     ];
 
-    function getDictForLang(langCode) {
-      if (BASE_TRANSLATIONS[langCode]) return BASE_TRANSLATIONS[langCode];
-      const p = LANG_PROFILES[langCode];
-      if (!p) return BASE_TRANSLATIONS.en;
-      return Object.assign({}, BASE_TRANSLATIONS.en, {
-        brand_nexus: p.brand,
-        hero_headline: p.head,
-        btn_ask: p.ask,
-        btn_go_hkwb: p.hkwb,
-        btn_go_hkbank: p.hkbank,
-        wp_prefix: p.wp,
-        faq_prefix: p.faq
-      });
-    }
-
-    let currentLineupKey = "basic";
-    let currentLangCode = "ko";
-
-    function renderDocsForLang(dict) {
-      const wpList = document.getElementById("whitepaper50List");
-      if (wpList) {
-        const prefix = dict.wp_prefix || "Whitepaper";
-        wpList.innerHTML = WHITEPAPER_50_TOPICS.map((item, i) =>
-          "<li><strong>[" + prefix + " " + (i + 1) + "]</strong> " + item + "</li>"
-        ).join("");
-      }
-      const faqList = document.getElementById("faq20List");
-      if (faqList) {
-        const prefix = dict.faq_prefix || "FAQ";
-        faqList.innerHTML = FAQ_20_TOPICS.map((item, i) =>
-          "<li><strong>[" + prefix + " " + (i + 1) + "]</strong> " + item + "</li>"
-        ).join("");
-      }
-    }
-
-    function applyNexusLanguage(langCode) {
-      const meta = NEXUS_60_LANGUAGES.find(l => l.code === langCode) || NEXUS_60_LANGUAGES[0];
-      currentLangCode = meta.code;
-      const dict = getDictForLang(meta.code);
-
-      document.documentElement.lang = meta.code;
-      document.documentElement.dir = meta.dir;
-      try { localStorage.setItem("hk_nexus_lang", meta.code); } catch (_) {}
-
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) el.textContent = dict[key];
-      });
-
-      const descBox = document.getElementById("lineupDescBox");
-      if (descBox) {
-        const dKey = "desc_" + currentLineupKey;
-        descBox.textContent = dict[dKey] || BASE_TRANSLATIONS.en[dKey];
-      }
-
-      const bbiniOut = document.getElementById("asiBbiniOutput");
-      if (bbiniOut && dict.bbini_welcome) {
-        bbiniOut.innerHTML = dict.bbini_welcome;
-      }
-      const bbiniIn = document.getElementById("asiBbiniInput");
-      if (bbiniIn && dict.bbini_ph) {
-        bbiniIn.placeholder = dict.bbini_ph;
-      }
-
-      renderDocsForLang(dict);
-      updatePiDiscount();
-    }
-
-    const openDrawerBtn = document.getElementById("openDrawerBtn");
-    const nexusLeftSidebar = document.getElementById("nexusLeftSidebar");
-    const drawerBackdrop = document.getElementById("drawerBackdrop");
-
-    function openNexusDrawer() {
-      if (nexusLeftSidebar) nexusLeftSidebar.classList.add("open");
-      if (drawerBackdrop) drawerBackdrop.classList.add("open");
-      if (openDrawerBtn) openDrawerBtn.setAttribute("aria-expanded", "true");
-    }
-    function closeNexusDrawer() {
-      if (nexusLeftSidebar) nexusLeftSidebar.classList.remove("open");
-      if (drawerBackdrop) drawerBackdrop.classList.remove("open");
-      if (openDrawerBtn) openDrawerBtn.setAttribute("aria-expanded", "false");
-    }
-    if (openDrawerBtn) {
-      openDrawerBtn.addEventListener("click", () => {
-        const isOpen = nexusLeftSidebar && nexusLeftSidebar.classList.contains("open");
-        if (isOpen) closeNexusDrawer();
-        else openNexusDrawer();
-      });
-    }
-    document.addEventListener("keydown", e => {
-      if (e.key === "Escape") closeNexusDrawer();
-    });
-
-    function toggleDocPanel(triggerBtn, panelId) {
-      const target = document.getElementById(panelId);
-      if (!target) return;
-      const wasOpen = target.classList.contains("open");
-      document.querySelectorAll(".sidebar-doc-panel").forEach(p => {
-        p.classList.remove("open");
-        p.scrollTop = 0;
-      });
-      document.querySelectorAll(".acc-trigger").forEach(b => b.classList.remove("active-acc"));
-      if (!wasOpen) {
-        target.classList.add("open");
-        if (triggerBtn) triggerBtn.classList.add("active-acc");
-      }
-    }
-
+    // 5. 스마트 글래스 4종 라인업 전환
     function selectLineup(btn, key) {
       currentLineupKey = key;
       document.querySelectorAll(".lineup-tab").forEach(el => el.classList.remove("active"));
       if (btn) btn.classList.add("active");
       const dict = getDictForLang(currentLangCode);
       const box = document.getElementById("lineupDescBox");
-      if (box) box.textContent = dict["desc_" + key] || BASE_TRANSLATIONS.en["desc_" + key];
+      if (box) {
+        box.textContent = dict["desc_" + key] || BASE_TRANSLATIONS.ko["desc_" + key];
+      }
     }
 
+    // 6. 파이결제 10% 할인 계산기 (외부 앱 이동 없이 100% 페이지 내 즉시 적용)
     function computePiDiscountValues() {
       const input = document.getElementById("piPriceInput");
       const raw = input ? Math.max(0, Number(input.value) || 0) : 0;
@@ -1178,7 +1646,7 @@
       if (!summary) return;
       const { raw, discount, finalPay } = computePiDiscountValues();
       const dict = getDictForLang(currentLangCode);
-      const labels = dict.calc_fmt || ["Original", "10% Discount", "Final Pay"];
+      const labels = dict.calc_fmt || ["원금", "10% 할인액", "최종 결제 금액"];
       summary.textContent =
         labels[0] + ": ₩ " + raw.toLocaleString() +
         " · " + labels[1] + ": -₩ " + discount.toLocaleString() +
@@ -1188,31 +1656,37 @@
     function applyPiDiscountInPage() {
       const { raw, discount, finalPay } = computePiDiscountValues();
       const dict = getDictForLang(currentLangCode);
-      const labels = dict.calc_fmt || ["Original", "10% Discount", "Final Pay"];
+      const labels = dict.calc_fmt || ["원금", "10% 할인액", "최종 결제 금액"];
       const box = document.getElementById("piAppliedBox");
       if (!box) return;
       box.classList.add("show");
       box.innerHTML =
-        "<div>" + (dict.calc_applied_msg || "✅ Pi Payment 10% discount applied!") + "</div>" +
-        "<div style='margin-top:4px; color:#bbf7d0;'>" +
+        "<div>" + (dict.calc_applied_msg || "✅ 파이(Pi) 결제 10% 할인이 이 화면에서 즉시 적용되었습니다!") + "</div>" +
+        "<div style='margin-top:4px; color:#a7f3d0;'>" +
         labels[0] + ": ₩ " + raw.toLocaleString() +
         " → " + labels[1] + ": -₩ " + discount.toLocaleString() +
         " → <strong>" + labels[2] + ": ₩ " + finalPay.toLocaleString() + "</strong></div>";
     }
 
+    // 7. ASI 삐니 질문 응답
     function askAsiBbini() {
       const input = document.getElementById("asiBbiniInput");
       const output = document.getElementById("asiBbiniOutput");
       if (!input || !output) return;
       const q = input.value.trim();
-      if (!q) { input.focus(); return; }
-      let reply = "문의하신 내용은 좌측 삼선 메뉴(백서 50선·FAQ 20선) 또는 support@hkwb.world (추천인 ljw2358)로 안내됩니다.";
+      if (!q) {
+        input.focus();
+        return;
+      }
+      let reply = "문의하신 내용은 좌측 삼선 메뉴(백서 50선·FAQ 20선) 또는 공식 고객지원(support@hkwb.world, 추천인 ljw2358)을 통해 안내받으실 수 있습니다.";
       if (/as|수리|고장|점검|교환|service|repair/i.test(q)) {
-        reply = "🛠️ <strong>A/S 안내:</strong> 전국 SK·KT·LG 통신 3사 매장 및 support@hkwb.world 로 접수해 주세요.";
+        reply = "🛠️ <strong>스마트 글래스 A/S 안내:</strong> 전국 SK·KT·LG 통신 3사 매장 및 공식 이메일(support@hkwb.world)로 접수하시면 신속히 점검·교환해 드립니다.";
       } else if (/이율|이자|예치|해지|rate|interest|deposit/i.test(q)) {
-        reply = "📈 <strong>예치 이율:</strong> HK-BANK 기본 대비 HKWB는 +2%p 우대, 중도 해지 이율은 2%입니다.";
+        reply = "📈 <strong>예치 이율 안내:</strong> 6개월(4~7%), 1년(6~10%), 2년(8~14%), 3년(10~18%), 5년(15~23%)이며, HKWB는 +2%p 우대, 중도 해지 이율은 2%입니다.";
       } else if (/은행|hkwb|hk 인터넷 은행|송금|지갑|bank|wallet/i.test(q)) {
-        reply = "🏦 <strong>은행 이동:</strong> 하단 'HKWB 이동' 또는 'HK 인터넷 은행 이동' 버튼을 눌러 주세요.";
+        reply = "🏦 <strong>은행 이동 안내:</strong> 하단 'HKWB 이동(hkwb.world)' 또는 'HK 인터넷 은행 이동(ljw2358.github.io/HK-BANK)' 버튼을 누르시면 바로 연결됩니다.";
+      } else if (/백서|faq|미카|mica|클라리티|clarity|aml|kyc|whitepaper/i.test(q)) {
+        reply = "📘 <strong>백서·FAQ·규제 보안 안내:</strong> 왼쪽 상단 삼선(☰) 버튼을 누르시면 왼쪽 사이드바에서 백서 50선, FAQ 20선, AML/KYC, MiCA, CLARITY 보안 문서를 바로 확인하실 수 있습니다.";
       }
       output.innerHTML = "🤖 <strong>ASI 삐니:</strong> " + reply;
       input.value = "";
@@ -1228,6 +1702,14 @@
         selectEl.value = saved;
         applyNexusLanguage(saved);
         selectEl.addEventListener("change", e => applyNexusLanguage(e.target.value));
+      }
+      const wpList = document.getElementById("whitepaper50List");
+      if (wpList) {
+        wpList.innerHTML = WHITEPAPER_50_TOPICS.map(item => "<li>" + item + "</li>").join("");
+      }
+      const faqList = document.getElementById("faq20List");
+      if (faqList) {
+        faqList.innerHTML = FAQ_20_TOPICS.map(item => "<li>" + item + "</li>").join("");
       }
     });
   </script>
